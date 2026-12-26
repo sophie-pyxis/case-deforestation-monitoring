@@ -24,6 +24,9 @@ import http.server
 # Results are kept as JSON, because Python, the page and a person can all read it.
 import json
 
+# The rules for a used port are not the same on every system.
+import os
+
 # The exit code goes back to the shell.
 import sys
 
@@ -51,8 +54,18 @@ class _QuietHandler(http.server.SimpleHTTPRequestHandler):
         """Write nothing."""
 
 
+# Windows gives this option another meaning, so the default of the standard library is not safe there.
+class LocalServer(http.server.ThreadingHTTPServer):
+    """A server that never shares its port with another program."""
+
+    # On Linux and macOS this only allows a quick restart; on Windows two servers could take one port.
+    allow_reuse_address = os.name != "nt"
+    # Two servers on one port would answer in turns.
+    allow_reuse_port = False
+
+
 # The first free port is used, so an old window does not block a new one.
-def make_server(folder: Path, ports: range = PORTS) -> http.server.ThreadingHTTPServer:
+def make_server(folder: Path, ports: range = PORTS) -> LocalServer:
     """Return a local server for the page."""
     # The handler needs to know its folder.
     handler = functools.partial(_QuietHandler, directory=str(folder))
@@ -61,7 +74,7 @@ def make_server(folder: Path, ports: range = PORTS) -> http.server.ThreadingHTTP
         # A used port raises an error, which is normal here.
         try:
             # Only this computer can open the page.
-            return http.server.ThreadingHTTPServer(("127.0.0.1", port), handler)
+            return LocalServer(("127.0.0.1", port), handler)
         # Another program has this port.
         except OSError:
             # Try the next one.
