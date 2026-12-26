@@ -1,0 +1,5 @@
+* text=auto eol=lf
+docs/index.html linguist-generated=true
+docs/img/*.svg linguist-generated=true
+docs/site/world.json linguist-generated=true
+data/*.geojson linguist-vendored=true

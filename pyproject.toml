@@ -1,32 +1,70 @@
+# The project file: what the package is, what it needs, and how it is checked.
+
+# How the package is built.
 [build-system]
-requires = ["setuptools>=77"]
-build-backend = "setuptools.build_meta"
+requires = ["setuptools>=77"]  # This version understands the short form of the licence.
+build-backend = "setuptools.build_meta"  # The standard builder, already in the lock file.
 
+# What the package is.
 [project]
-name = "deforestation"
-version = "1.0.0"
-description = "Measuring deforested area without counting a hectare twice."
-readme = "README.md"
-requires-python = ">=3.11"
-license = "MIT"
-authors = [{ name = "Sophie Pyxis" }]
-dependencies = ["geopandas>=1.0", "shapely>=2.0", "pyproj>=3.6", "pandas>=2.2", "numpy>=2"]
+name = "deforestation"  # The name used after `python -m`.
+version = "2.0.0"  # A new major number, because the functions of version 1 are gone.
+description = "Deforested area without counting a hectare twice, and the size of each mistake."  # Shown by pip.
+readme = "README.md"  # The first page that a reader sees.
+requires-python = ">=3.12"  # The `type` statement needs this version.
+license = "MIT"  # Covers the code; data/README.md names the licence of the public data.
+authors = [{ name = "Sophie Pyxis" }]  # The author of the case and of the articles about it.
+dependencies = [  # Three libraries are enough; ADR 0007 lists the refused ones.
+    "shapely>=2.1",  # Geometry operations, by the GEOS library.
+    "pyproj>=3.7",  # Coordinate systems, by the PROJ library.
+    "numpy>=2",  # Both libraries above exchange their data as NumPy arrays.
+]
 
+# Tools for people who change the code; readers do not need them.
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.8"]
+dev = [  # Installed by tasks.py, so that every reader can run the checks.
+    "pytest>=8",  # Runs the tests.
+    "ruff>=0.8",  # Finds common mistakes and keeps one format.
+    "mypy>=1.13",  # Finds wrong types before the code runs.
+    "types-shapely>=2.1",  # Shapely does not ship its own types.
+]
 
+# A short command after the install.
 [project.scripts]
-deforestation-monitoring = "deforestation.pipeline:main"
+deforestation = "deforestation.__main__:main"  # The same entry as `python -m deforestation`.
 
+# Where the package lives.
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["src"]  # A separate folder, so that tests use the installed package.
 
+# Settings of the test runner.
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests"]  # Do not search in docs or tools.
+pythonpath = ["tools"]  # The documentation tools are scripts, not a package.
 
+# Settings of the linter.
 [tool.ruff]
-line-length = 100
-src = ["src", "tests"]
+line-length = 120  # Wide enough for a comment beside the code.
 
+# Which mistakes the linter looks for.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]  # Errors, imports, old syntax, likely bugs, needless code.
+
+# Settings of the type checker.
+[tool.mypy]
+strict = true  # Every function says what it takes and what it returns.
+files = ["src", "tools", "tests"]  # Tools and tests are code too.
+mypy_path = ["src", "tools"]  # A list works on every system, while the separator of a text does not.
+explicit_package_bases = true  # Lets scripts and the package be checked in one run.
+
+# Three exceptions, each for one file and one reason.
+[tool.ruff.lint.per-file-ignores]
+"tools/page.py" = ["E501"]  # Some lines of HTML are longer than the limit.
+"tests/test_tools.py" = ["E402"]  # The tools folder is added to the path before the imports.
+"tools/alternatives.py" = ["E402"]  # The same for the src folder.
+"tasks.py" = ["UP036"]  # The version check gives a clear message to readers with an old Python.
+
+# The refused packages are measured by one script and are not installed here.
+[[tool.mypy.overrides]]
+module = ["duckdb.*", "h3.*", "pyarrow.*"]  # Used only by tools/alternatives.py.
+ignore_missing_imports = true  # Their types are not needed for one script.
