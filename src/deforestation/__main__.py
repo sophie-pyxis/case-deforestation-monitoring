@@ -104,7 +104,7 @@ def main(arguments: list[str] | None = None) -> int:
     # One word chooses the task.
     tasks = parser.add_subparsers(dest="task", required=True)
     # Shows the results and serves the page.
-    tasks.add_parser("up", help="print the main numbers and open the page on this computer")
+    tasks.add_parser("up", help="print the main numbers and serve the page on this computer")
     # Repeats all measurements.
     tasks.add_parser("study", help="run every experiment again and write the results")
     # For data of the reader.

@@ -1,0 +1,27 @@
+<p>You are the analyst. The forest is synthetic, so the truth is known. Change one choice and watch the published number move. Then ask why it moved.</p>
+<div class="panel">
+  <div>
+    <label>Cut-off date of the report: <output id="s-date"></output><input type="range" id="s-day" min="0" step="1"></label>
+    <label>Smallest alert that counts<br><select id="s-minimum"></select></label>
+    <label>How alerts are added<br><select id="s-rule"></select></label>
+    <label>Map used to measure<br><select id="s-projection"></select></label>
+    <p><button type="button" id="s-trap">Show me the trap</button> <button type="button" id="s-reset">Reset</button></p>
+  </div>
+  <div role="status" aria-live="polite">
+    <p>Reported: <output id="s-reported"></output><br>Really cleared: <output id="s-truth"></output><br>Difference: <output id="s-difference"></output></p>
+    <svg id="s-bars" viewBox="0 0 320 150" role="img" aria-label="Bars that compare the report with the truth" style="width:100%;height:auto"></svg>
+    <p id="s-words"></p>
+  </div>
+</div>
+<div class="panel" style="margin-top:1rem;display:block">
+  <p style="margin-top:0">
+    <button type="button" id="s-in">Zoom in</button> <button type="button" id="s-out">Zoom out</button>
+    <label style="display:inline-block;margin:.4rem .8rem"><input type="checkbox" id="s-show-truth" checked> Truth</label>
+    <label style="display:inline-block;margin:.4rem .8rem"><input type="checkbox" id="s-show-alerts" checked> Alerts</label>
+    <label style="display:inline-block;margin:.4rem .8rem"><input type="checkbox" id="s-show-properties"> Properties and reserves</label>
+  </p>
+  <svg id="s-map" tabindex="0" role="img" aria-label="Map of the synthetic forest. Use the arrow keys to move, plus and minus to zoom." style="width:100%;height:auto;display:block;background:#0a1a13;border-radius:.8rem;touch-action:pan-y"></svg>
+  <p><small>Mint line: ground that was really cleared. Orange: alerts that count. Grey: alerts under the minimum size. Blue: river. White dashes: borders of three invented municipalities. Click the map and use the arrow keys, + and −.</small></p>
+</div>
+<div class="scroll" tabindex="0" role="group" aria-label="Hectares by municipality"><table><caption>What each municipality would read in the report (hectares)</caption><thead><tr><th scope="col">Municipality</th><th scope="col">Your choice</th><th scope="col">Rules of this project</th></tr></thead><tbody id="s-rows"></tbody></table></div>
+<script type="application/json" id="world-data">{{WORLD}}</script>

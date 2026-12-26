@@ -42,7 +42,7 @@ PYTHON = VENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 
 # Each task is a list of commands; each command is a list of words for that Python.
 TASKS: dict[str, list[list[str]]] = {
-    # Print the main numbers and open the page on this computer.
+    # Print the main numbers and serve the page on this computer.
     "up": [["-m", "deforestation", "up"]],
     # All tests, without the network.
     "test": [["-m", "pytest", "-q"]],

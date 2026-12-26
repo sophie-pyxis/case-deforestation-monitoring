@@ -1,0 +1,24 @@
+<!-- The opening scene. tools/build_docs.py fills the marks with stars, river, clearing and trees. -->
+<style>.scan{transform-origin:388px 72px;animation:scan 7s ease-in-out infinite}@keyframes scan{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-14deg)}}.edge{stroke-dasharray:26 16;animation:edge 5s linear infinite}@keyframes edge{to{stroke-dashoffset:-84}}.still .scan,.still .edge{animation:none}@media (prefers-reduced-motion:reduce){.scan,.edge{animation:none}}</style>
+<defs>
+<linearGradient id="h-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1c"/><stop offset=".25" stop-color="#0d2c3a"/><stop offset=".4" stop-color="#1c5a55"/></linearGradient>
+<linearGradient id="h-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5e8f5"/><stop offset="1" stop-color="#125a78"/></linearGradient>
+<radialGradient id="h-soil"><stop offset="0" stop-color="#ffcf8a"/><stop offset="1" stop-color="#a4532a"/></radialGradient>
+<linearGradient id="h-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9fff1" stop-opacity=".75"/><stop offset="1" stop-color="#6ee7b7" stop-opacity=".12"/></linearGradient>
+<clipPath id="h-clip"><rect x="16" y="0" width="728" height="462" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#h-clip)">
+<rect x="16" width="728" height="470" fill="url(#h-sky)"/>
+{{STARS}}
+<circle cx="118" cy="62" r="25" fill="#f6f1d5"/><circle cx="110" cy="56" r="4" fill="#d9d2ac"/><circle cx="126" cy="70" r="3" fill="#d9d2ac"/><circle cx="122" cy="52" r="2.4" fill="#d9d2ac"/>
+<path d="M16 172Q120 128 230 158T450 146T640 154T744 138V200H16z" fill="#0b2a2b"/>
+<rect x="16" y="168" width="728" height="302" fill="#041410"/>
+<path d="{{RIVER}}Z" fill="url(#h-water)" fill-opacity=".9"/>
+<path d="{{CLEARING}}Z" fill="url(#h-soil)"/>
+{{STUMPS}}
+{{TREES}}
+<g class="scan"><path d="M388 78L190 330Q255 352 320 330z" fill="url(#h-beam)"/><ellipse cx="255" cy="331" rx="66" ry="10" fill="none" stroke="#d9fff1" stroke-width="2.5"/></g>
+<path class="edge" d="{{CLEARING}}Z" fill="none" stroke="#6ee7b7" stroke-width="3.4"/>
+<g class="float"><g transform="translate(388 62) rotate(-14)"><path d="M-22 0H22" stroke="#cbd5e1" stroke-width="3"/><path d="M-84 -13h58v26h-58zM26 -13h58v26H26z" fill="#17439b" stroke="#a5c8ff" stroke-width="1.6"/><path d="M-69 -13v26M-55 -13v26M-41 -13v26M41 -13v26M55 -13v26M69 -13v26M-84 0h58M26 0h58" stroke="#a5c8ff" stroke-opacity=".6"/><rect x="-19" y="-17" width="38" height="34" rx="5" fill="#f8d57e" stroke="#fff3c9"/><path d="M-11 17a11 9 0 0 0 22 0z" fill="#e2e8f0"/><circle class="twinkle" cx="0" cy="-23" r="3.2" fill="#f87171"/></g></g>
+{{LIGHTS}}
+</g>

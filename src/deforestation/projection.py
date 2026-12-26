@@ -108,7 +108,7 @@ def to_equal_area(shapes: Shapes, source: str | None) -> Shapes:
     # The registry says where the projection is valid.
     area = CRS.from_user_input(EQUAL_AREA).area_of_use
     # The registry has this entry; the test here satisfies the type checker.
-    if area is None:  # pragma: no cover - the entry exists wherever the code exists
+    if area is None:
         # Without limits there is no protection.
         raise OutsideAreaError("the projection has no published limits")
     # One box around all shapes is enough to find a shape that is far away.
