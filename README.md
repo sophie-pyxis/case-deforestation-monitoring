@@ -1,65 +1,166 @@
-![A satellite over a forest lights a clearing that lies across a municipal border](docs/img/hero.svg)
+**English** | [Português](README.pt-BR.md)
+
+![A satellite scans the edge of a clearing in a forest at night](docs/img/hero.svg)
 
 # Deforestation by municipality
 
-Measuring deforested area without counting a hectare twice.
+Measuring deforested area without counting a hectare twice, and knowing the size of each mistake.
 
 > **Mentoring case study.** Inspired by hiring challenges I have taken and by processes I have run, in the geospatial technology sector. Rewritten from scratch with synthetic data and not affiliated with any company. I have 12+ years in data, including research, and have led and hired data teams.
 
+**[Open the interactive page](https://sophie-pyxis.github.io/case-deforestation-monitoring/)**: figures, the code explained line by line, and a simulator in which you publish the number.
+
 ## In one minute
 
-Satellite alerts must become one number per municipality, so that inspectors know where to go. Three quiet mistakes change that number: measuring an alert before cutting it at the border, adding alerts that overlap, and using one UTM zone for a state that spans three. This pipeline prevents the three and **fails if area in and area out differ**.
+Satellite alerts must become one number per municipality, so that inspectors know where to go. The number is easy to get and easy to get wrong. Two satellites report the same clearing. A border cuts an alert in two. The map stretches the area. Clouds hide a cut for weeks.
 
-### From alert to priority
+This repository grows a synthetic forest in which every cut is known. It then makes each mistake on purpose and measures it in hectares.
 
-![Cut at the border first, and only then measure](docs/img/pipeline.svg)
+**The largest mistake** is to add alerts without joining them: +86.0%. **The most dangerous one** is quieter. With a minimum alert size of 8 ha, the report is only 4.1 ha away from the truth, while 108.0 ha of real clearing are missing and 103.9 ha were never cleared. The total is right because two errors cancel each other.
+
+**An alert is not proof.** The program measures shapes. It cannot know who cut, why, or with which permission.
+
+![Bars with the size of each measurement mistake in hectares](docs/img/budget.svg)
+
+## Run it
+
+You need Python 3.12 or newer. The first run downloads the locked packages; after that, nothing needs the internet, an account or Docker.
+
+```sh
+git clone https://github.com/sophie-pyxis/case-deforestation-monitoring.git
+cd case-deforestation-monitoring
+make up            # or: python3 tasks.py up
+```
+
+It prints the main numbers and serves the page at `http://127.0.0.1:8150`, until you press Ctrl+C. The other tasks:
+
+| Task | Without make | What it does |
+|---|---|---|
+| `make test` | `python3 tasks.py test` | All tests, offline |
+| `make demo` | `python3 tasks.py demo` | Runs the study again and writes `docs/results.json` |
+| `make docs` | `python3 tasks.py docs` | Draws the figures and both pages again |
+| `make lint` | `python3 tasks.py lint` | Style, types, and one explanation for every line of code |
+
+Measure your own GeoJSON files. Alerts need `id` and `seen` (a date), places need `id`:
+
+```sh
+.venv/bin/python -m deforestation measure alerts.geojson places.geojson --min-ha 3
+```
+
+On Windows the first part is `.venv\Scripts\python`.
+
+## How it works
+
+![Seven steps from files to report, with four places where the run can stop](docs/img/pipeline.svg)
 
 ## Decisions
 
 | ADR | Decision | Why |
 |---|---|---|
-| [0001](docs/adr/0001-equal-area-projection.md) | Measure in an equal-area projection | One UTM zone distorts a wide state |
-| [0002](docs/adr/0002-cut-then-measure.md) | Cut at the border, then measure | The other order doubles border alerts |
+| [0001](docs/adr/0001-equal-area-projection.md) | Measure in an equal-area projection | One UTM zone bends a wide country |
+| [0002](docs/adr/0002-cut-then-measure.md) | Cut at the border, then measure | The other order pays border alerts twice |
 | [0003](docs/adr/0003-refuse-unknown-crs.md) | Refuse a layer with no coordinate system | A guess moves the map in silence |
-
-### Three mistakes and their fix
-
-![Three quiet mistakes, and the step that prevents each](docs/img/mistakes.svg)
+| [0004](docs/adr/0004-published-projection-code.md) | Use EPSG:10857 and check the location | A private text ignored the datum of old maps |
+| [0005](docs/adr/0005-first-month-wins.md) | Give each hectare to its first month | A place cannot lose 200% of itself |
+| [0006](docs/adr/0006-report-shared-ground.md) | Report shared ground instead of stopping | Property registries do overlap |
+| [0007](docs/adr/0007-few-dependencies.md) | Three libraries, and no spatial database | The others were measured and refused |
+| [0008](docs/adr/0008-public-clip.md) | Include a small public clip | An outside number checks the ruler |
 
 ## Results
 
-Six tests cover the three mistakes with small shapes that can be checked by hand:
+`make demo` writes every number below to [docs/results.json](docs/results.json), and a test compares this page with that file.
 
-| Case | Expected |
+| Measure | Result |
 |---|---|
-| Alert split by a border | Half to each side, and the sum equals the alert |
-| Same alert sent twice | Counted once |
-| Far west of the state | Within 0.1% of the ellipsoid, where zone 23 misses by over 0.5% |
+| Really cleared | 1,588.1 ha |
+| Reported by the rules here (alerts of 3 ha or more) | 1,692.3 ha |
+| Middle wait for an alert, dry and wet months | 6.5 and 13 days |
+| Cuts never half seen at that size | 17 of 64 |
+| Seen ground that lands in a later month than its cut | 33.1% |
+| Hidden by clouds on 2026-01-02 | 64.1 ha |
+| Ground claimed by two properties | 39.9 ha |
+| River sand that looks like a clearing | 20.5 ha |
+| PRODES clip: official area and ours | 694.57 and 694.58 ha |
+| The same clip with swapped axes | 404.36 ha |
 
-## Run it
+One wrong choice at a time, against the reference:
 
-```sh
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-deforestation-monitoring
-pytest
-```
+| Choice | Reported | Against the reference |
+|---|---|---|
+| Every alert added | 3,146.9 ha | +1,454.6 ha (+86.0%) |
+| Whole alert to each neighbour | 2,113.7 ha | +421.4 ha (+24.9%) |
+| No minimum size | 1,813.5 ha | +121.2 ha (+7.2%) |
+| Minimum of 25 ha | 1,204.0 ha | -488.3 ha (-28.9%) |
+| Measured on: UTM zone 22 | 1,695.5 ha | +3.2 ha (+0.2%) |
+| Measured on: UTM zone 23 | 1,732.0 ha | +39.7 ha (+2.3%) |
+| Measured on: Web Mercator | 1,779.6 ha | +87.3 ha (+5.2%) |
+| Measured on: Square degrees | 1,740.8 ha | +48.5 ha (+2.9%) |
+
+![Missed and false hectares cross near 8 hectares](docs/img/minimum.svg)
+
+The minimum size, in hectares:
+
+| Smallest alert | Reported | Missed | Never cleared |
+|---|---|---|---|
+| 0 | 1,813.5 | 21.3 | 246.7 |
+| 0.5 | 1,791.1 | 25.0 | 228.1 |
+| 1 | 1,764.8 | 31.5 | 208.2 |
+| 2 | 1,721.9 | 40.2 | 174.0 |
+| 3 | 1,692.3 | 54.6 | 158.8 |
+| 5 | 1,631.4 | 79.7 | 123.0 |
+| 6.25 | 1,618.3 | 90.4 | 120.6 |
+| 8 | 1,584.0 | 108.0 | 103.9 |
+| 10 | 1,548.3 | 131.4 | 91.6 |
+| 15 | 1,488.1 | 180.3 | 80.3 |
+| 20 | 1,351.9 | 308.1 | 71.9 |
+| 25 | 1,204.0 | 441.8 | 57.7 |
+
+## What version 1 got wrong
+
+Version 1 promised to fail if area was lost. A second reading found that it did not. Each line below is now a test.
+
+| Input | What version 1 did |
+|---|---|
+| An alert with no month | Left it out of the total, with no message |
+| The same place in two months | Ranked it with 200% of its territory |
+| Two municipalities with one name | Added them together, then crashed in the ranking |
+| Neighbours with different points on one border | Stopped: 23,688.56 ha in, 33,563.19 ha out |
+| A long border along a parallel | Gave 84% of a clearing to the wrong side |
+| A map in the old SAD69 system | Gave 48.7 ha to the wrong municipality |
+| Latitude before longitude | Returned an empty table, with no message |
+| A shape across the 180 degree meridian | Reported 23,575.5 ha outside, with no message |
+| A missing shape | Left it out, with no message |
+| A line, or an outline with a spike | Crashed inside a library |
+| Two places that overlap | Stopped, with no way forward |
+| Ten times more alerts | Took 100 times longer |
 
 ## Limits
 
-- Shapes are synthetic squares and circles, not real municipalities or alerts.
-- An area reported in two months counts in both. Decide with the user if that is a new event.
-- The pipeline adds up alerts. It does not judge if an alert is right, which needs field or image samples (Olofsson et al., 2014).
+- Forest, satellites, clouds and properties are invented. The percentages belong to this forest, not to Brazil.
+- The public clip checks the ruler, not the alerts: 57 polygons in one small box.
+- Whether a cut inside a reserve is legal depends on facts that are not in a map.
+- With real data the truth is unknown. Accuracy then needs reference samples from the ground or from finer images (Olofsson et al., 2014).
+- The projection and the location check cover Brazil on land.
+- Months follow the date of the image, not the date of the cut.
+
+## Reading order of the code
+
+1. [measure.py](src/deforestation/measure.py): the rules, with no files and no network
+2. [projection.py](src/deforestation/projection.py): coordinate systems and the location check
+3. [errors.py](src/deforestation/errors.py) and [geojson.py](src/deforestation/geojson.py): refusals and input
+4. [world.py](src/deforestation/world.py) and [satellite.py](src/deforestation/satellite.py): the forest and those who watch it
+5. [experiments.py](src/deforestation/experiments.py): each mistake, made on purpose
+6. [test_measure.py](tests/test_measure.py): the defects of version 1
 
 ## Study it
 
 | Document | For |
 |---|---|
-| [Architecture](docs/architecture.md) | Views by reader, C4 levels and quality attributes |
-| [Decisions](docs/adr) | Context, decision, options refused and consequences |
-| [Mentoring guide](docs/mentoring.md) | Questions for engineers and architects |
-| [Sources](docs/references.md) | Papers, theses, books and standards behind the choices |
+| [Architecture](docs/architecture.md) | Views by reader, quality attributes and their evidence |
+| [Decisions](docs/adr) | Context, decision, refused options, and when to change |
+| [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects |
+| [Sources](docs/references.md) | Papers, a thesis, standards and official documentation |
 
 ## Licence and credits
 
-[MIT](LICENSE). Written by Sophie Pyxis. Work goes straight to `main` in small commits, and CI checks each one.
+Code and texts: [MIT](LICENSE). Written by Sophie Pyxis. The file `data/prodes_clip.geojson` is adapted from PRODES, by INPE, under [CC BY-SA 4.0](data/README.md). Work goes straight to `main` in small commits, and CI checks each one.
