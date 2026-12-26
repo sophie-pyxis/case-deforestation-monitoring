@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 762" width="760" role="img" aria-labelledby="maps-t maps-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="maps-t">O mapa errado soma 17% no extremo oeste e 42% no extremo sul</title>
+<desc id="maps-d">Dois gráficos. O fuso UTM 22 cresce de zero, perto de 54 graus oeste, até o extremo oeste; o Web Mercator passa de 40 por cento a 33 graus sul.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="762" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O mapa errado soma 17% no extremo oeste e 42% no extremo sul</text>
+<g transform="translate(0 54)">
+<line x1="70" y1="240" x2="720" y2="240" stroke="#2a3036"/>
+<line x1="70" y1="173.333" x2="720" y2="173.333" stroke="#2a3036"/>
+<line x1="70" y1="106.667" x2="720" y2="106.667" stroke="#2a3036"/>
+<line x1="70" y1="40" x2="720" y2="40" stroke="#2a3036"/>
+<line x1="70" y1="560" x2="720" y2="560" stroke="#2a3036"/>
+<line x1="70" y1="493.333" x2="720" y2="493.333" stroke="#2a3036"/>
+<line x1="70" y1="426.667" x2="720" y2="426.667" stroke="#2a3036"/>
+<line x1="70" y1="360" x2="720" y2="360" stroke="#2a3036"/>
+<text x="62" y="244.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">0%</text>
+<text x="62" y="177.833" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">6%</text>
+<text x="62" y="111.167" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">12%</text>
+<text x="62" y="44.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">18%</text>
+<text x="70" y="260" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-74°</text>
+<text x="232.5" y="260" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-64°</text>
+<text x="395" y="260" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-54°</text>
+<text x="557.5" y="260" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-44°</text>
+<text x="720" y="260" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-34°</text>
+<text x="395" y="282" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">longitude, a 12° sul</text>
+<text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">erro de área</text>
+<path d="M70.0 50.4L102.5 85.0L135.0 115.3L167.5 141.9L200.0 164.9L232.5 184.4L265.0 200.9L297.5 214.3L330.0 225.0L362.5 232.9L395.0 238.0L427.5 240.6L460.0 240.6L492.5 237.9L525.0 232.6L557.5 224.6L590.0 213.8L622.5 200.1L655.0 183.6L687.5 163.8" fill="none" stroke="#c084fc" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#c084fc" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 50.4L102.5 85.0L135.0 115.3L167.5 141.9L200.0 164.9L232.5 184.4L265.0 200.9L297.5 214.3L330.0 225.0L362.5 232.9L395.0 238.0L427.5 240.6L460.0 240.6L492.5 237.9L525.0 232.6L557.5 224.6L590.0 213.8L622.5 200.1L655.0 183.6L687.5 163.8"/></circle>
+<path d="M70.0 240.0L102.5 240.0L135.0 240.0L167.5 240.0L200.0 240.0L232.5 240.0L265.0 240.0L297.5 240.0L330.0 240.0L362.5 240.0L395.0 240.0L427.5 240.0L460.0 240.0L492.5 240.0L525.0 240.0L557.5 240.0L590.0 240.0L622.5 240.0L655.0 240.0L687.5 240.0" fill="none" stroke="#6ee7b7" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#6ee7b7" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 240.0L102.5 240.0L135.0 240.0L167.5 240.0L200.0 240.0L232.5 240.0L265.0 240.0L297.5 240.0L330.0 240.0L362.5 240.0L395.0 240.0L427.5 240.0L460.0 240.0L492.5 240.0L525.0 240.0L557.5 240.0L590.0 240.0L622.5 240.0L655.0 240.0L687.5 240.0"/></circle>
+<text x="62" y="564.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">0%</text>
+<text x="62" y="497.833" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">15%</text>
+<text x="62" y="431.167" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">30%</text>
+<text x="62" y="364.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">45%</text>
+<text x="70" y="580" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-33°</text>
+<text x="232.5" y="580" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-23,5°</text>
+<text x="395" y="580" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-14°</text>
+<text x="557.5" y="580" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">-4,5°</text>
+<text x="720" y="580" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">5°</text>
+<text x="395" y="602" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">latitude, a 54° oeste</text>
+<text x="30" y="348" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">erro de área</text>
+<path d="M70.0 371.6L104.2 398.3L138.4 421.9L172.6 442.9L206.8 461.5L241.1 477.9L275.3 492.3L309.5 505.0L343.7 516.0L377.9 525.5L412.1 533.6L446.3 540.5L480.5 546.0L514.7 550.4L548.9 553.7L583.2 555.8L617.4 556.9L651.6 556.8L685.8 555.7L720.0 553.6" fill="none" stroke="#f87171" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 371.6L104.2 398.3L138.4 421.9L172.6 442.9L206.8 461.5L241.1 477.9L275.3 492.3L309.5 505.0L343.7 516.0L377.9 525.5L412.1 533.6L446.3 540.5L480.5 546.0L514.7 550.4L548.9 553.7L583.2 555.8L617.4 556.9L651.6 556.8L685.8 555.7L720.0 553.6"/></circle>
+<path d="M70.0 473.3L104.2 484.6L138.4 494.7L172.6 503.9L206.8 512.1L241.1 519.5L275.3 526.1L309.5 532.0L343.7 537.2L377.9 541.7L412.1 545.6L446.3 548.9L480.5 551.6L514.7 553.8L548.9 555.4L583.2 556.4L617.4 556.9L651.6 556.9L685.8 556.4L720.0 555.3" fill="none" stroke="#a1a1aa" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#a1a1aa" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 473.3L104.2 484.6L138.4 494.7L172.6 503.9L206.8 512.1L241.1 519.5L275.3 526.1L309.5 532.0L343.7 537.2L377.9 541.7L412.1 545.6L446.3 548.9L480.5 551.6L514.7 553.8L548.9 555.4L583.2 556.4L617.4 556.9L651.6 556.9L685.8 556.4L720.0 555.3"/></circle>
+<text x="200" y="100" font-size="14" font-weight="700" fill="#c084fc" text-anchor="start">UTM fuso 22</text>
+<text x="360" y="230" font-size="14" font-weight="700" fill="#6ee7b7" text-anchor="start">Albers do Brasil</text>
+<text x="210" y="410" font-size="14" font-weight="700" fill="#f87171" text-anchor="start">Web Mercator</text>
+<text x="90" y="525" font-size="14" font-weight="700" fill="#a1a1aa" text-anchor="start">graus quadrados</text>
+</g>
+<line x1="20" y1="708" x2="740" y2="708" stroke="#2a3036"/>
+<text x="20" y="728" font-size="13" fill="#b9c3ca">Resultados medidos. Erro de área de pequenos quadrados em relação ao elipsoide. Verde-água: Albers do Brasil,</text>
+<text x="20" y="746" font-size="13" fill="#b9c3ca">sempre em zero. Violeta: UTM fuso 22. Vermelho: Web Mercator. Cinza: graus quadrados.</text>
+</svg>

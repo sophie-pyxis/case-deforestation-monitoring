@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 622" width="760" role="img" aria-labelledby="life-t life-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="life-t">An alert is a question: this program never moves it to confirmed</title>
+<desc id="life-d">Seen, then dropped or measured by the program; then reviewed, and confirmed or closed as not a clearing by people.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="622" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">An alert is a question: this program never moves it to confirmed</text>
+<g transform="translate(0 54)">
+<rect x="20" y="6" width="720" height="250" rx="16" fill="#a1a1aa" fill-opacity="0.05" stroke="#a1a1aa" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M270 77L175 77L175 168" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 168) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.66s" begin="-0.00s" repeatCount="indefinite" path="M270 77L175 77L175 168"/></circle>
+<path d="M490 77L585 77L585 168" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(585 168) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.66s" begin="-0.40s" repeatCount="indefinite" path="M490 77L585 77L585 168"/></circle>
+<path d="M585 238L585 300" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(585 300) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M585 238L585 300"/></circle>
+<path d="M585 366L585 420" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(585 420) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M585 366L585 420"/></circle>
+<path d="M470 333L175 333L175 420" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(175 420) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.46s" begin="-1.60s" repeatCount="indefinite" path="M470 333L175 333L175 420"/></circle>
+<text x="36" y="30" font-size="13.5" font-weight="700" fill="#a1a1aa" text-anchor="start">Decided by the program</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="270" y="44" width="220" height="66" rx="12" fill="#14181b"/>
+<rect x="270" y="44" width="220" height="66" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="276" y="54" width="4" height="46" rx="2" fill="#fb923c"/>
+</g>
+<text x="290" y="73" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Seen</text>
+<text x="290" y="92" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">one image, one day</text>
+<path transform="translate(459 54) scale(.85)" d="M7 19a4 4 0 0 1-1-8 6 6 0 0 1 12-1 4.500 4.500 0 0 1 0 9z" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="60" y="168" width="230" height="70" rx="12" fill="#14181b"/>
+<rect x="60" y="168" width="230" height="70" rx="12" fill="#a1a1aa" fill-opacity="0.13" stroke="#a1a1aa" stroke-width="1.4"/>
+<rect x="66" y="178" width="4" height="50" rx="2" fill="#a1a1aa"/>
+</g>
+<text x="80" y="199" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Dropped, but listed</text>
+<text x="80" y="218" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">under the minimum size</text>
+<path transform="translate(259 178) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="470" y="168" width="230" height="70" rx="12" fill="#14181b"/>
+<rect x="470" y="168" width="230" height="70" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="476" y="178" width="4" height="50" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="490" y="199" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Measured</text>
+<text x="490" y="218" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">hectares, place, month</text>
+<path transform="translate(669 178) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="470" y="300" width="230" height="66" rx="12" fill="#14181b"/>
+<rect x="470" y="300" width="230" height="66" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="476" y="310" width="4" height="46" rx="2" fill="#f472b6"/>
+</g>
+<text x="490" y="329" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Under review</text>
+<text x="490" y="348" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">visit or finer image</text>
+<path transform="translate(669 310) scale(.85)" d="M12 4a4 4 0 1 0 .01 0M4 21c0-5 4-7 8-7s8 2 8 7" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="470" y="420" width="230" height="66" rx="12" fill="#14181b"/>
+<rect x="470" y="420" width="230" height="66" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="476" y="430" width="4" height="46" rx="2" fill="#facc15"/>
+</g>
+<text x="490" y="449" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Confirmed</text>
+<text x="490" y="468" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">with evidence on file</text>
+<path transform="translate(669 430) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="60" y="420" width="230" height="66" rx="12" fill="#14181b"/>
+<rect x="60" y="420" width="230" height="66" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="66" y="430" width="4" height="46" rx="2" fill="#f87171"/>
+</g>
+<text x="80" y="449" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Not a clearing</text>
+<text x="80" y="468" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">here: 20.5 ha of river sand</text>
+<path transform="translate(259 430) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="188.29" y="52" width="68.42" height="20" rx="6" fill="#0b0d0e"/>
+<text x="222.5" y="66.5" font-size="13" fill="#f2f4f3" text-anchor="middle">too small</text>
+<rect x="491.915" y="52" width="91.17" height="20" rx="6" fill="#0b0d0e"/>
+<text x="537.5" y="66.5" font-size="13" fill="#f2f4f3" text-anchor="middle">large enough</text>
+<rect x="592" y="259" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="609.115" y="273.5" font-size="13" fill="#f2f4f3" text-anchor="middle">ask</text>
+<rect x="592" y="383" width="68.03" height="20" rx="6" fill="#0b0d0e"/>
+<text x="626.015" y="397.5" font-size="13" fill="#f2f4f3" text-anchor="middle">evidence</text>
+<rect x="278.54" y="308" width="87.92" height="20" rx="6" fill="#0b0d0e"/>
+<text x="322.5" y="322.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no cut found</text>
+</g>
+<line x1="20" y1="568" x2="740" y2="568" stroke="#2a3036"/>
+<text x="20" y="588" font-size="13" fill="#b9c3ca">States. Boxes are states of one alert. Inside the dashed frame the program decides; below it, only people with</text>
+<text x="20" y="606" font-size="13" fill="#b9c3ca">evidence from the ground.</text>
+</svg>

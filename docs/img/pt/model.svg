@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 634" width="760" role="img" aria-labelledby="model-t model-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="model-t">O relatório leva junto o que ficou de fora, e assim o número pode ser defendido</title>
+<desc id="model-d">Alertas e lugares alimentam o relatório, que guarda linhas, total, fora, comum, descartado e reparado.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="634" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O relatório leva junto o que ficou de fora, e assim o número pode ser defendido</text>
+<g transform="translate(0 54)">
+<path d="M190 122L190 146L260 146L260 170" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(260 170) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M190 122L190 146L260 146L260 170"/></circle>
+<path d="M570 98L570 146L500 146L500 170" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(500 170) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.03s" begin="-0.40s" repeatCount="indefinite" path="M570 98L570 146L500 146L500 170"/></circle>
+<path d="M380 358L380 420" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(380 420) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M380 358L380 420"/></circle>
+<rect x="30" y="6" width="320" height="116" rx="12" fill="#14181b" stroke="#fb923c" stroke-width="1.4"/>
+<rect class="wave" x="30" y="6" width="320" height="32" rx="12" fill="#fb923c" fill-opacity="0.2"/>
+<text x="44" y="27" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Alerta</text>
+<text x="44" y="59" font-size="13" font-weight="700" fill="#fb923c" text-anchor="start">id</text>
+<text x="336" y="59" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">um alerta</text>
+<text x="44" y="83" font-size="13" font-weight="700" fill="#fb923c" text-anchor="start">seen</text>
+<text x="336" y="83" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">dia da imagem</text>
+<text x="44" y="107" font-size="13" font-weight="700" fill="#fb923c" text-anchor="start">shape</text>
+<text x="336" y="107" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">contorno</text>
+<rect x="410" y="6" width="320" height="92" rx="12" fill="#14181b" stroke="#38bdf8" stroke-width="1.4"/>
+<rect class="wave" x="410" y="6" width="320" height="32" rx="12" fill="#38bdf8" fill-opacity="0.2"/>
+<text x="424" y="27" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Lugar</text>
+<text x="424" y="59" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">id</text>
+<text x="716" y="59" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">código oficial</text>
+<text x="424" y="83" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">shape</text>
+<text x="716" y="83" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">limites</text>
+<rect x="180" y="170" width="400" height="188" rx="12" fill="#14181b" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect class="wave" x="180" y="170" width="400" height="32" rx="12" fill="#6ee7b7" fill-opacity="0.2"/>
+<text x="194" y="191" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Relatório</text>
+<text x="194" y="223" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">rows</text>
+<text x="566" y="223" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">uma por mês e lugar</text>
+<text x="194" y="247" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">total</text>
+<text x="566" y="247" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">cada hectare uma vez</text>
+<text x="194" y="271" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">outside</text>
+<text x="566" y="271" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">área em nenhum lugar</text>
+<text x="194" y="295" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">shared</text>
+<text x="566" y="295" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">área em mais de um lugar</text>
+<text x="194" y="319" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">dropped</text>
+<text x="566" y="319" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">alertas abaixo do mínimo</text>
+<text x="194" y="343" font-size="13" font-weight="700" fill="#6ee7b7" text-anchor="start">repaired</text>
+<text x="566" y="343" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">alertas com contorno corrigido</text>
+<rect x="180" y="420" width="400" height="92" rx="12" fill="#14181b" stroke="#facc15" stroke-width="1.4"/>
+<rect class="wave" x="180" y="420" width="400" height="32" rx="12" fill="#facc15" fill-opacity="0.2"/>
+<text x="194" y="441" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Linha</text>
+<text x="194" y="473" font-size="13" font-weight="700" fill="#facc15" text-anchor="start">month, place</text>
+<text x="566" y="473" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">a chave</text>
+<text x="194" y="497" font-size="13" font-weight="700" fill="#facc15" text-anchor="start">hectares</text>
+<text x="566" y="497" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">vistos aqui pela primeira vez</text>
+<rect x="387" y="379" width="95.33" height="20" rx="6" fill="#0b0d0e"/>
+<text x="434.665" y="393.5" font-size="13" fill="#f2f4f3" text-anchor="middle">guarda várias</text>
+</g>
+<line x1="20" y1="598" x2="740" y2="598" stroke="#2a3036"/>
+<text x="20" y="618" font-size="13" fill="#b9c3ca">Modelo de dados. Cada caixa é um registro com seus campos. As setas mostram qual registro vem de qual.</text>
+</svg>

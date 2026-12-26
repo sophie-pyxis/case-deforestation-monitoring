@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 546" width="760" role="img" aria-labelledby="axes-t axes-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="axes-t">Swapped axes turn 695 ha into a believable 404 ha, unless the location is checked</title>
+<desc id="axes-d">The analyst sends a file with latitude first, the location check refuses it, the analyst swaps the axes and gets the official area.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="546" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Swapped axes turn 695 ha into a believable 404 ha, unless the location is</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">checked</text>
+<g transform="translate(0 78)">
+<line x1="95" y1="46" x2="95" y2="406" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="285" y1="46" x2="285" y2="406" stroke="#fb923c" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="475" y1="46" x2="475" y2="406" stroke="#bef264" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="665" y1="46" x2="665" y2="406" stroke="#6ee7b7" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M95 98L285 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.00s" repeatCount="indefinite" path="M95 98L285 98"/></circle>
+<path d="M285 144L475 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 144) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.40s" repeatCount="indefinite" path="M285 144L475 144"/></circle>
+<path d="M475 190L95 190" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 190) rotate(180)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="5.43s" begin="-0.80s" repeatCount="indefinite" path="M475 190L95 190"/></circle>
+<path d="M95 236L285 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 236) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-1.20s" repeatCount="indefinite" path="M95 236L285 236"/></circle>
+<path d="M285 282L475 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-1.60s" repeatCount="indefinite" path="M285 282L475 282"/></circle>
+<path d="M475 328L665 328" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(665 328) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-2.00s" repeatCount="indefinite" path="M475 328L665 328"/></circle>
+<path d="M665 374L95 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 374) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="8.14s" begin="-2.40s" repeatCount="indefinite" path="M665 374L95 374"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="16" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
+</g>
+<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Analyst</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="206" y="10" width="4" height="26" rx="2" fill="#fb923c"/>
+</g>
+<text x="220" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">File reader</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="396" y="10" width="4" height="26" rx="2" fill="#bef264"/>
+</g>
+<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Location check</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="586" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="600" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Measurement</text>
+<rect x="132.65" y="73" width="114.7" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">file, latitude first</text>
+<rect x="351.77" y="119" width="56.46" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">shapes</text>
+<rect x="156.605" y="165" width="256.79" height="20" rx="6" fill="#0b0d0e"/>
+<text x="285" y="179.5" font-size="13" fill="#f2f4f3" text-anchor="middle">refused: outside Brazil, swapped axes?</text>
+<rect x="127.32" y="211" width="125.36" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">file, longitude first</text>
+<rect x="351.77" y="257" width="56.46" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">shapes</text>
+<rect x="524.22" y="303" width="91.56" height="20" rx="6" fill="#0b0d0e"/>
+<text x="570" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">inside Brazil</text>
+<rect x="286.055" y="349" width="187.89" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">694.58 ha; official 694.57 ha</text>
+</g>
+<line x1="20" y1="492" x2="740" y2="492" stroke="#2a3036"/>
+<text x="20" y="512" font-size="13" fill="#b9c3ca">Failure and recovery (sequence). Read from top to bottom. Dashed red: the refusal. Dashed grey: the answer. The</text>
+<text x="20" y="530" font-size="13" fill="#b9c3ca">57 polygons are public PRODES data; their service sends latitude first.</text>
+</svg>

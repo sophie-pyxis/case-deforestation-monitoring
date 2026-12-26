@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 846" width="760" role="img" aria-labelledby="pipeline-t pipeline-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="pipeline-t">Primeiro recortar, por último medir: sete passos, e quatro deles podem parar a execução</title>
+<desc id="pipeline-d">Os arquivos são lidos, reparados, projetados, filtrados, unidos, recortados nas divisas e conferidos; erros param a execução.</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="846" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Primeiro recortar, por último medir: sete passos, e quatro deles podem parar a</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">execução</text>
+<g transform="translate(0 78)">
+<path d="M400 38L500 38" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(500 38) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M400 38L500 38"/></circle>
+<path d="M400 124L500 124" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(500 124) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M400 124L500 124"/></circle>
+<path d="M215 68L215 94" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 94) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M215 68L215 94"/></circle>
+<path d="M400 210L500 210" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(500 210) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M400 210L500 210"/></circle>
+<path d="M215 154L215 180" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 180) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M215 154L215 180"/></circle>
+<path d="M215 240L215 266" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 266) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M215 240L215 266"/></circle>
+<path d="M215 326L215 352" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 352) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.40s" repeatCount="indefinite" path="M215 326L215 352"/></circle>
+<path d="M215 412L215 438" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 438) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.80s" repeatCount="indefinite" path="M215 412L215 438"/></circle>
+<path d="M400 554L500 554" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(500 554) rotate(0)" fill="#f87171"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="1.80s" begin="-3.20s" repeatCount="indefinite" path="M400 554L500 554"/></circle>
+<path d="M215 498L215 524" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 524) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-3.60s" repeatCount="indefinite" path="M215 498L215 524"/></circle>
+<path d="M215 584L215 622" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(215 622) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-4.00s" repeatCount="indefinite" path="M215 584L215 622"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="30" y="8" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="8" width="370" height="60" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="36" y="18" width="4" height="40" rx="2" fill="#fb923c"/>
+</g>
+<text x="50" y="34" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Ler os arquivos</text>
+<text x="50" y="53" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">alertas e lugares, com o sistema</text>
+<path transform="translate(369 18) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="500" y="14" width="240" height="48" rx="12" fill="#14181b"/>
+<rect x="500" y="14" width="240" height="48" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="506" y="24" width="4" height="28" rx="2" fill="#f87171"/>
+</g>
+<text x="520" y="33" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Sem dia ou sem</text>
+<text x="520" y="52" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">sistema</text>
+<path transform="translate(709 24) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="30" y="94" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="94" width="370" height="60" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="36" y="104" width="4" height="40" rx="2" fill="#c084fc"/>
+</g>
+<text x="50" y="120" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Reparar contornos</text>
+<text x="50" y="139" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">linhas cruzadas e pontas soltas</text>
+<path transform="translate(369 104) scale(.85)" d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="500" y="100" width="240" height="48" rx="12" fill="#14181b"/>
+<rect x="500" y="100" width="240" height="48" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="506" y="110" width="4" height="28" rx="2" fill="#f87171"/>
+</g>
+<text x="520" y="128.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Sem área ou id repetido</text>
+<path transform="translate(709 110) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="30" y="180" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="180" width="370" height="60" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="36" y="190" width="4" height="40" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="50" y="206" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Levar para área equivalente</text>
+<text x="50" y="225" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">curvar divisas longas, aplicar o datum</text>
+<path transform="translate(369 190) scale(.85)" d="M12 3a9 9 0 1 0 .01 0M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="500" y="186" width="240" height="48" rx="12" fill="#14181b"/>
+<rect x="500" y="186" width="240" height="48" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="506" y="196" width="4" height="28" rx="2" fill="#f87171"/>
+</g>
+<text x="520" y="214.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Fora do Brasil</text>
+<path transform="translate(709 196) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="30" y="266" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="266" width="370" height="60" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="36" y="276" width="4" height="40" rx="2" fill="#c084fc"/>
+</g>
+<text x="50" y="292" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Aplicar a área mínima</text>
+<text x="50" y="311" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">o que sai é informado</text>
+<path transform="translate(369 276) scale(.85)" d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="30" y="352" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="352" width="370" height="60" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="36" y="362" width="4" height="40" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="50" y="378" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Unir; vale o primeiro mês</text>
+<text x="50" y="397" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">sobreposição conta uma vez no ano</text>
+<path transform="translate(369 362) scale(.85)" d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:4.05s">
+<rect x="30" y="438" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="438" width="370" height="60" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="36" y="448" width="4" height="40" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="50" y="464" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Recortar nas divisas</text>
+<text x="50" y="483" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">cada lado recebe só a sua parte</text>
+<path transform="translate(369 448) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:4.5s">
+<rect x="30" y="524" width="370" height="60" rx="12" fill="#14181b"/>
+<rect x="30" y="524" width="370" height="60" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="534" width="4" height="40" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="550" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Medir e comparar</text>
+<text x="50" y="569" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">partes e todo, mapa e elipsoide</text>
+<path transform="translate(369 534) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:4.95s">
+<rect x="500" y="530" width="240" height="48" rx="12" fill="#14181b"/>
+<rect x="500" y="530" width="240" height="48" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="506" y="540" width="4" height="28" rx="2" fill="#f87171"/>
+</g>
+<text x="520" y="558.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">As somas não batem</text>
+<path transform="translate(709 540) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:5.4s">
+<rect x="30" y="622" width="370" height="66" rx="12" fill="#14181b"/>
+<rect x="30" y="622" width="370" height="66" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="36" y="632" width="4" height="46" rx="2" fill="#facc15"/>
+</g>
+<text x="50" y="651" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Relatório</text>
+<text x="50" y="670" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">total, fora, comum, descartado, reparado</text>
+<path transform="translate(369 632) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="423.395" y="13" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="450" y="27.5" font-size="13" fill="#f2f4f3" text-anchor="middle">parada</text>
+<rect x="423.395" y="99" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="450" y="113.5" font-size="13" fill="#f2f4f3" text-anchor="middle">parada</text>
+<rect x="423.395" y="185" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="450" y="199.5" font-size="13" fill="#f2f4f3" text-anchor="middle">parada</text>
+<rect x="423.395" y="529" width="53.21" height="20" rx="6" fill="#0b0d0e"/>
+<text x="450" y="543.5" font-size="13" fill="#f2f4f3" text-anchor="middle">parada</text>
+</g>
+<line x1="20" y1="792" x2="740" y2="792" stroke="#2a3036"/>
+<text x="20" y="812" font-size="13" fill="#b9c3ca">Fluxo de dados. Leia de cima para baixo. As caixas vermelhas à direita são os motivos de parada; nesse caso</text>
+<text x="20" y="830" font-size="13" fill="#b9c3ca">nenhum número é publicado.</text>
+</svg>
