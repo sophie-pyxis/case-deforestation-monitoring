@@ -1,0 +1,627 @@
+{
+ "truth_ha": 1588.1,
+ "clearings": 64,
+ "sandbank_ha": 20.5,
+ "choices": {
+  "reference_ha": 1692.3,
+  "reference_alerts": 133,
+  "outside_ha": 0.9,
+  "projection_percent": {
+   "Equal area (Brazil Albers)": 0.0,
+   "UTM zone 22": 0.19,
+   "UTM zone 23": 2.35,
+   "Web Mercator": 5.16,
+   "Square degrees": 2.86
+  },
+  "projection_ha": {
+   "Equal area (Brazil Albers)": 0.0,
+   "UTM zone 22": 3.2,
+   "UTM zone 23": 39.7,
+   "Web Mercator": 87.3,
+   "Square degrees": 48.5
+  },
+  "added_ha": 3146.9,
+  "whole_ha": 2113.7,
+  "shared_ha": 39.9,
+  "in_reserve_ha": 567.0,
+  "no_minimum_ha": 1813.5,
+  "no_minimum_alerts": 571,
+  "under_one_ha_alerts": 359,
+  "ranking": [
+   [
+    "M1",
+    1119.0,
+    6.25
+   ],
+   [
+    "M2",
+    349.4,
+    2.27
+   ],
+   [
+    "M3",
+    222.9,
+    2.25
+   ]
+  ]
+ },
+ "minimum": [
+  {
+   "minimum": 0.0,
+   "reported": 1813.5,
+   "missed": 21.3,
+   "false": 246.7
+  },
+  {
+   "minimum": 0.5,
+   "reported": 1791.1,
+   "missed": 25.0,
+   "false": 228.1
+  },
+  {
+   "minimum": 1.0,
+   "reported": 1764.8,
+   "missed": 31.5,
+   "false": 208.2
+  },
+  {
+   "minimum": 2.0,
+   "reported": 1721.9,
+   "missed": 40.2,
+   "false": 174.0
+  },
+  {
+   "minimum": 3.0,
+   "reported": 1692.3,
+   "missed": 54.6,
+   "false": 158.8
+  },
+  {
+   "minimum": 5.0,
+   "reported": 1631.4,
+   "missed": 79.7,
+   "false": 123.0
+  },
+  {
+   "minimum": 6.25,
+   "reported": 1618.3,
+   "missed": 90.4,
+   "false": 120.6
+  },
+  {
+   "minimum": 8.0,
+   "reported": 1584.0,
+   "missed": 108.0,
+   "false": 103.9
+  },
+  {
+   "minimum": 10.0,
+   "reported": 1548.3,
+   "missed": 131.4,
+   "false": 91.6
+  },
+  {
+   "minimum": 15.0,
+   "reported": 1488.1,
+   "missed": 180.3,
+   "false": 80.3
+  },
+  {
+   "minimum": 20.0,
+   "reported": 1351.9,
+   "missed": 308.1,
+   "false": 71.9
+  },
+  {
+   "minimum": 25.0,
+   "reported": 1204.0,
+   "missed": 441.8,
+   "false": 57.7
+  }
+ ],
+ "delay": {
+  "median_days_dry": 6.5,
+  "median_days_wet": 13,
+  "longest_days": 62,
+  "never_seen": 17,
+  "later_month_percent": 33.1,
+  "worst_day": 154,
+  "worst_date": "2026-01-02",
+  "cloud_gap_ha": 64.1,
+  "worst_missing_ha": 77.5,
+  "curve": [
+   {
+    "day": 14,
+    "truth": 96.1,
+    "missing": 85.0,
+    "missing_clear": 43.5
+   },
+   {
+    "day": 28,
+    "truth": 191.4,
+    "missing": 54.2,
+    "missing_clear": 6.3
+   },
+   {
+    "day": 42,
+    "truth": 256.6,
+    "missing": 39.1,
+    "missing_clear": 6.5
+   },
+   {
+    "day": 56,
+    "truth": 322.0,
+    "missing": 69.6,
+    "missing_clear": 37.2
+   },
+   {
+    "day": 70,
+    "truth": 545.1,
+    "missing": 37.6,
+    "missing_clear": 8.8
+   },
+   {
+    "day": 84,
+    "truth": 579.1,
+    "missing": 61.8,
+    "missing_clear": 10.5
+   },
+   {
+    "day": 98,
+    "truth": 685.5,
+    "missing": 121.0,
+    "missing_clear": 114.5
+   },
+   {
+    "day": 112,
+    "truth": 705.7,
+    "missing": 66.9,
+    "missing_clear": 32.8
+   },
+   {
+    "day": 126,
+    "truth": 763.2,
+    "missing": 91.2,
+    "missing_clear": 70.6
+   },
+   {
+    "day": 140,
+    "truth": 772.9,
+    "missing": 57.2,
+    "missing_clear": 17.2
+   },
+   {
+    "day": 154,
+    "truth": 800.1,
+    "missing": 77.5,
+    "missing_clear": 13.4
+   },
+   {
+    "day": 168,
+    "truth": 800.1,
+    "missing": 73.4,
+    "missing_clear": 13.4
+   },
+   {
+    "day": 182,
+    "truth": 800.1,
+    "missing": 49.1,
+    "missing_clear": 13.4
+   },
+   {
+    "day": 196,
+    "truth": 808.2,
+    "missing": 57.2,
+    "missing_clear": 21.5
+   },
+   {
+    "day": 210,
+    "truth": 837.6,
+    "missing": 54.3,
+    "missing_clear": 16.1
+   },
+   {
+    "day": 224,
+    "truth": 864.1,
+    "missing": 73.5,
+    "missing_clear": 20.4
+   },
+   {
+    "day": 238,
+    "truth": 864.1,
+    "missing": 43.5,
+    "missing_clear": 20.0
+   },
+   {
+    "day": 252,
+    "truth": 877.6,
+    "missing": 40.0,
+    "missing_clear": 32.7
+   },
+   {
+    "day": 266,
+    "truth": 914.9,
+    "missing": 58.5,
+    "missing_clear": 28.7
+   },
+   {
+    "day": 280,
+    "truth": 917.3,
+    "missing": 32.1,
+    "missing_clear": 27.2
+   },
+   {
+    "day": 294,
+    "truth": 946.2,
+    "missing": 42.1,
+    "missing_clear": 28.1
+   },
+   {
+    "day": 308,
+    "truth": 946.2,
+    "missing": 42.1,
+    "missing_clear": 28.1
+   },
+   {
+    "day": 322,
+    "truth": 1279.1,
+    "missing": 300.3,
+    "missing_clear": 298.2
+   },
+   {
+    "day": 336,
+    "truth": 1336.7,
+    "missing": 103.6,
+    "missing_clear": 87.2
+   },
+   {
+    "day": 350,
+    "truth": 1545.6,
+    "missing": 208.3,
+    "missing_clear": 206.8
+   },
+   {
+    "day": 364,
+    "truth": 1588.1,
+    "missing": 54.6,
+    "missing_clear": 52.9
+   }
+  ]
+ },
+ "maps": {
+  "utm_22_by_longitude": [
+   [
+    -74,
+    17.06
+   ],
+   [
+    -72,
+    13.95
+   ],
+   [
+    -70,
+    11.22
+   ],
+   [
+    -68,
+    8.83
+   ],
+   [
+    -66,
+    6.76
+   ],
+   [
+    -64,
+    5.0
+   ],
+   [
+    -62,
+    3.52
+   ],
+   [
+    -60,
+    2.31
+   ],
+   [
+    -58,
+    1.35
+   ],
+   [
+    -56,
+    0.64
+   ],
+   [
+    -54,
+    0.18
+   ],
+   [
+    -52,
+    -0.05
+   ],
+   [
+    -50,
+    -0.05
+   ],
+   [
+    -48,
+    0.19
+   ],
+   [
+    -46,
+    0.67
+   ],
+   [
+    -44,
+    1.39
+   ],
+   [
+    -42,
+    2.36
+   ],
+   [
+    -40,
+    3.59
+   ],
+   [
+    -38,
+    5.08
+   ],
+   [
+    -36,
+    6.86
+   ]
+  ],
+  "albers_by_longitude": [
+   [
+    -74,
+    0.0
+   ],
+   [
+    -72,
+    0.0
+   ],
+   [
+    -70,
+    0.0
+   ],
+   [
+    -68,
+    0.0
+   ],
+   [
+    -66,
+    0.0
+   ],
+   [
+    -64,
+    0.0
+   ],
+   [
+    -62,
+    0.0
+   ],
+   [
+    -60,
+    0.0
+   ],
+   [
+    -58,
+    0.0
+   ],
+   [
+    -56,
+    0.0
+   ],
+   [
+    -54,
+    0.0
+   ],
+   [
+    -52,
+    0.0
+   ],
+   [
+    -50,
+    0.0
+   ],
+   [
+    -48,
+    0.0
+   ],
+   [
+    -46,
+    0.0
+   ],
+   [
+    -44,
+    0.0
+   ],
+   [
+    -42,
+    0.0
+   ],
+   [
+    -40,
+    0.0
+   ],
+   [
+    -38,
+    0.0
+   ],
+   [
+    -36,
+    0.0
+   ]
+  ],
+  "mercator_by_latitude": [
+   [
+    -33,
+    42.4
+   ],
+   [
+    -31,
+    36.39
+   ],
+   [
+    -29,
+    31.07
+   ],
+   [
+    -27,
+    26.35
+   ],
+   [
+    -25,
+    22.17
+   ],
+   [
+    -23,
+    18.48
+   ],
+   [
+    -21,
+    15.23
+   ],
+   [
+    -19,
+    12.38
+   ],
+   [
+    -17,
+    9.9
+   ],
+   [
+    -15,
+    7.76
+   ],
+   [
+    -13,
+    5.93
+   ],
+   [
+    -11,
+    4.39
+   ],
+   [
+    -9,
+    3.14
+   ],
+   [
+    -7,
+    2.15
+   ],
+   [
+    -5,
+    1.42
+   ],
+   [
+    -3,
+    0.94
+   ],
+   [
+    -1,
+    0.7
+   ],
+   [
+    1,
+    0.71
+   ],
+   [
+    3,
+    0.96
+   ],
+   [
+    5,
+    1.45
+   ]
+  ],
+  "degrees_by_latitude": [
+   [
+    -33,
+    19.5
+   ],
+   [
+    -31,
+    16.97
+   ],
+   [
+    -29,
+    14.69
+   ],
+   [
+    -27,
+    12.63
+   ],
+   [
+    -25,
+    10.77
+   ],
+   [
+    -23,
+    9.11
+   ],
+   [
+    -21,
+    7.62
+   ],
+   [
+    -19,
+    6.29
+   ],
+   [
+    -17,
+    5.13
+   ],
+   [
+    -15,
+    4.11
+   ],
+   [
+    -13,
+    3.23
+   ],
+   [
+    -11,
+    2.49
+   ],
+   [
+    -9,
+    1.88
+   ],
+   [
+    -7,
+    1.4
+   ],
+   [
+    -5,
+    1.04
+   ],
+   [
+    -3,
+    0.8
+   ],
+   [
+    -1,
+    0.69
+   ],
+   [
+    1,
+    0.69
+   ],
+   [
+    3,
+    0.81
+   ],
+   [
+    5,
+    1.06
+   ]
+  ]
+ },
+ "prodes": {
+  "polygons": 57,
+  "official_ha": 694.57,
+  "measured_ha": 694.58,
+  "swapped_ha": 404.36
+ }
+}
