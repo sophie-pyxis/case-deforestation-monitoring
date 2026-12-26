@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 592" width="760" role="img" aria-labelledby="hero-t hero-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="hero-t">O relatório diz 3.147 ha. A floresta perdeu 1.588 ha.</title>
+<title id="hero-t">O relatório diz 3.152 ha. A floresta perdeu 1.588 ha.</title>
 <desc id="hero-d">Um satélite sobre uma floresta escura, à noite, varre a borda de uma clareira ao lado de um rio sinuoso.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="592" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O relatório diz 3.147 ha. A floresta perdeu 1.588 ha.</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O relatório diz 3.152 ha. A floresta perdeu 1.588 ha.</text>
 <g transform="translate(0 54)">
 <!-- The opening scene. tools/build_docs.py fills the marks with stars, river, clearing and trees. -->
 <style>.scan{transform-origin:388px 72px;animation:scan 7s ease-in-out infinite}@keyframes scan{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-14deg)}}.edge{stroke-dasharray:26 16;animation:edge 5s linear infinite}@keyframes edge{to{stroke-dashoffset:-84}}.still .scan,.still .edge{animation:none}@media (prefers-reduced-motion:reduce){.scan,.edge{animation:none}}</style>

@@ -103,6 +103,28 @@ def test_every_results_table_in_the_readme_is_current(code: str, name: str) -> N
     assert [row for row in rows if row not in readme] == []
 
 
+# Tables are generated, but the opening paragraph is prose, and prose becomes old in silence.
+@pytest.mark.parametrize(("code", "name"), [("en-GB", "README.md"), ("pt-BR", "README.pt-BR.md")])
+def test_the_headline_numbers_of_the_readme_are_current(code: str, name: str) -> None:
+    """The numbers in the first paragraphs are the measured ones."""
+    # The committed results.
+    results = json.loads((ROOT / "docs" / "results.json").read_text(encoding="utf-8"))
+    # The minimum size with the most convincing total.
+    best = build_docs.nearest(results)
+    # The largest mistake, in percent.
+    more = 100 * (results["choices"]["added_ha"] / results["choices"]["reference_ha"] - 1)
+    # The distance of the convincing total, and the two errors behind it.
+    values = [f"+{more:.1f}%", f"{abs(best['reported'] - results['truth_ha']):.1f} ha"]
+    # Missed ground comes first in the sentence.
+    values += [f"{best['missed']} ha", f"{best['false']} ha", f"{best['minimum']:g} ha"]
+    # Only the text before the first command is the headline.
+    headline = (ROOT / name).read_text(encoding="utf-8").split("```")[0]
+    # Numbers follow the language of the document.
+    with words.language(code):
+        # An old number is named in the message.
+        assert [value for value in values if words.say(value) not in headline] == []
+
+
 # A page that needs the internet does not open on a plane, and tells others who reads it.
 @pytest.mark.parametrize("path", PAGES, ids=("english", "portuguese"))
 def test_the_page_loads_nothing_from_outside(path: Path) -> None:

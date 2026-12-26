@@ -18,7 +18,7 @@ Read the README first. Use the [simulator](https://sophie-pyxis.github.io/case-d
 
 | Question | A good answer contains |
 |---|---|
-| The total differs from the truth by 0.3%. Is the system good? | Not yet known. It asks for missed and false ground apart, because errors with opposite signs cancel each other. |
+| The total differs from the truth by 0.7%. Is the system good? | Not yet known. It asks for missed and false ground apart, because errors with opposite signs cancel each other. |
 | How do you choose the minimum alert size? | It shows both curves, asks what a missed cut and a useless visit cost, and does not tune the size until the total looks nice. |
 | How would you run this for the whole country every day? | Grid cells, an index, reconciliation for each cell and for the sum, and a plan for polygons on cell edges. It measures before it buys a database. |
 | A correction for August arrives in October. What changes? | Every month from August on, because the first month wins. It keeps the published version and explains the difference. |

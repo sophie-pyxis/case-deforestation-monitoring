@@ -13,6 +13,9 @@ from __future__ import annotations
 # The committed results are JSON.
 import json
 
+# Finds the numbers inside an outline.
+import re
+
 # Paths work the same on all systems.
 from pathlib import Path
 
@@ -91,7 +94,7 @@ def test_the_same_seed_gives_the_same_alerts() -> None:
     first, second = watch_all(WORLD), watch_all(make_world())
     # Same ids in the same order.
     assert [alert.id for alert in first] == [alert.id for alert in second]
-    # Same outlines, point by point.
+    # Same outlines, point by point, without any tolerance.
     assert shapely.equals_exact(np.array([a.shape for a in first]), np.array([a.shape for a in second])).all()
 
 
@@ -130,7 +133,13 @@ def test_the_public_clip_has_no_owner_or_property_fields() -> None:
 
 # The lesson of the case must stay true when the code changes.
 def test_a_total_can_be_right_while_its_parts_are_wrong(fresh: Study) -> None:
-    """At one minimum size the errors cancel each other."""
+    """At one minimum size the errors cancel each other, here and in ten other forests."""
+    # The same question in forests with other seeds.
+    others = fresh[0]["other_forests"]
+    # In each of them one total is within one percent of the truth.
+    assert others["largest_gap_percent"] < 1
+    # And hides more than ten percent of wrong ground.
+    assert others["wrong_range_percent"][0] > 10
     # The truth that nobody has with real data.
     truth = fresh[0]["truth_ha"]
     # The total that is nearest to the truth.
@@ -141,6 +150,35 @@ def test_a_total_can_be_right_while_its_parts_are_wrong(fresh: Study) -> None:
     assert best["missed"] + best["false"] > 0.1 * truth
 
 
+# Processors may differ in a last digit; anything larger is a real change of the result.
+SMALL = {"results.json": 0.11, "site/world.json": 1.01}
+
+
+# Tables, texts and drawings are compared in different ways, so this walks through all of them.
+def same(new: Any, kept: Any, bound: float) -> bool:
+    """Say whether two results agree: names, counts and texts exactly, measured numbers within a bound."""
+    # The same names in the same order.
+    if isinstance(new, dict):
+        # A missing or new name is a change of structure.
+        return list(new) == list(kept) and all(same(new[name], kept[name], bound) for name in new)
+    # Lists and tuples are the same thing in JSON.
+    if isinstance(new, list | tuple):
+        # Every position must agree.
+        return len(new) == len(kept) and all(same(a, b, bound) for a, b in zip(new, kept, strict=True))
+    # Outlines are texts with numbers; their letters say how many points there are.
+    if isinstance(new, str) and isinstance(kept, str) and new.startswith("M") and "L" in new:
+        # The whole units of both outlines.
+        a, b = ([int(unit) for unit in re.findall(r"-?\d+", text)] for text in (new, kept))
+        # The same number of points, each within the bound.
+        return len(a) == len(b) and max(abs(x - y) for x, y in zip(a, b, strict=True)) <= bound
+    # Only decimal numbers are measured; whole hectares of the page are rounded and use the larger bound.
+    if isinstance(new, float) or (isinstance(new, int) and bound > 1):
+        # The bound is stated in the README.
+        return bool(abs(new - kept) <= bound)
+    # Counts, dates and names have no tolerance.
+    return bool(new == kept)
+
+
 # The page and the README show the committed files, so they must be the real result.
 def test_the_committed_results_are_what_the_study_gives(fresh: Study) -> None:
     """Running the study again gives the files in docs/."""
@@ -148,8 +186,21 @@ def test_the_committed_results_are_what_the_study_gives(fresh: Study) -> None:
     for value, name in zip(fresh, ("results.json", "site/world.json"), strict=True):
         # The committed file.
         kept = json.loads((ROOT / "docs" / name).read_text(encoding="utf-8"))
-        # Through JSON and back, so that tuples and lists compare as equal.
-        assert json.loads(json.dumps(value)) == kept, f"{name} is old: run python tasks.py demo"
+        # The bound belongs to the file: tenths of a hectare in the results, whole units on the page.
+        assert same(value, kept, SMALL[name]), f"{name} is old: run python tasks.py demo"
+
+
+# The bound must not hide a real change.
+def test_the_comparison_sees_a_change_above_the_last_digit() -> None:
+    """A tenth passes; half a hectare, a new count and a moved point do not."""
+    # The last digit may differ between processors.
+    assert same({"ha": 1692.3, "n": 133}, {"ha": 1692.2, "n": 133}, 0.11)
+    # Half a hectare is a different result.
+    assert not same({"ha": 1692.3}, {"ha": 1692.8}, 0.11)
+    # A count is exact.
+    assert not same({"n": 133}, {"n": 134}, 0.11)
+    # An outline with another point is another outline.
+    assert not same("M1 2L3 4Z", "M1 2L3 4L5 6Z", 1.01)
 
 
 # The simulator and the study are two calculations of the same report.

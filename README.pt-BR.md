@@ -16,7 +16,7 @@ Alertas de satélite precisam virar um número por município, para que a fiscal
 
 Este repositório cria uma floresta sintética em que cada corte é conhecido. Depois comete cada erro de propósito e o mede em hectares.
 
-**O maior erro** é somar alertas sem uni-los: +86,0%. **O mais perigoso** é mais discreto. Com área mínima de 8 ha por alerta, o relatório fica a só 4,1 ha da verdade, enquanto faltam 108,0 ha de desmatamento real e 103,9 ha nunca foram desmatados. O total acerta porque dois erros se cancelam.
+**O maior erro** é somar alertas sem uni-los: +85,5%. **O mais perigoso** é mais discreto. Com área mínima de 7 ha por alerta, o relatório fica a só 11,0 ha (0,7%) da verdade, enquanto faltam 101,8 ha de desmatamento real e 112,8 ha nunca foram desmatados. O total parece certo porque dois erros se cancelam. Outras dez florestas sintéticas mostram a mesma armadilha, cada uma no seu tamanho.
 
 **Alerta não é prova.** O programa mede formas. Ele não tem como saber quem cortou, por que, nem com qual autorização.
 
@@ -73,13 +73,15 @@ No Windows, a primeira parte é `.venv\Scripts\python`.
 | Medida | Resultado |
 |---|---|
 | Desmatado de fato | 1.588,1 ha |
-| Relatado pelas regras daqui (alertas de 3 ha ou mais) | 1.692,3 ha |
+| Relatado pelas regras daqui (alertas de 3 ha ou mais) | 1.699,0 ha |
 | Espera mediana por um alerta, meses secos e chuvosos | 6,5 e 13 dias |
-| Cortes nunca vistos nem pela metade nesse tamanho | 17 de 64 |
-| Área vista que cai em um mês posterior ao do corte | 33,1% |
-| Escondido por nuvens em 2026-01-02 | 64,1 ha |
+| Cortes nunca vistos nem pela metade nesse tamanho | 16 de 64 |
+| Área vista que cai em um mês posterior ao do corte | 33,4% |
+| Escondido por nuvens em 2026-01-02 | 63,5 ha |
 | Área declarada por duas propriedades | 39,9 ha |
 | Areia do rio que parece clareira | 20,5 ha |
+| Dez outras florestas: área mínima com o melhor total | 3 a 8 ha |
+| Dez outras florestas: área errada por trás desse total | 14,3% a 18,4% da verdade |
 | Recorte do PRODES: área oficial e a nossa | 694,57 e 694,58 ha |
 | O mesmo recorte com os eixos trocados | 404,36 ha |
 
@@ -87,33 +89,34 @@ Uma escolha errada por vez, contra a referência:
 
 | Escolha | Relatado | Contra a referência |
 |---|---|---|
-| Todos os alertas somados | 3.146,9 ha | +1.454,6 ha (+86,0%) |
-| Alerta inteiro a cada vizinho | 2.113,7 ha | +421,4 ha (+24,9%) |
-| Sem área mínima | 1.813,5 ha | +121,2 ha (+7,2%) |
-| Mínimo de 25 ha | 1.204,0 ha | -488,3 ha (-28,9%) |
-| Medido em: UTM fuso 22 | 1.695,5 ha | +3,2 ha (+0,2%) |
-| Medido em: UTM fuso 23 | 1.732,0 ha | +39,7 ha (+2,3%) |
-| Medido em: Web Mercator | 1.779,6 ha | +87,3 ha (+5,2%) |
-| Medido em: Graus quadrados | 1.740,8 ha | +48,5 ha (+2,9%) |
+| Todos os alertas somados | 3.151,7 ha | +1.452,7 ha (+85,5%) |
+| Alerta inteiro a cada vizinho | 2.120,9 ha | +421,9 ha (+24,8%) |
+| Sem área mínima | 1.818,4 ha | +119,4 ha (+7,0%) |
+| Mínimo de 25 ha | 1.207,5 ha | -491,5 ha (-28,9%) |
+| Medido em: UTM fuso 22 | 1.702,2 ha | +3,2 ha (+0,2%) |
+| Medido em: UTM fuso 23 | 1.738,9 ha | +39,9 ha (+2,3%) |
+| Medido em: Web Mercator | 1.786,7 ha | +87,7 ha (+5,2%) |
+| Medido em: Graus quadrados | 1.747,7 ha | +48,7 ha (+2,9%) |
 
-![Hectares que faltam e hectares falsos se cruzam perto de 8 hectares](docs/img/pt/minimum.svg)
+![Hectares que faltam e hectares falsos se cruzam perto de 7 hectares](docs/img/pt/minimum.svg)
 
 A área mínima, em hectares:
 
 | Menor alerta | Relatado | Faltou | Nunca desmatado |
 |---|---|---|---|
-| 0 | 1.813,5 | 21,3 | 246,7 |
-| 0,5 | 1.791,1 | 25,0 | 228,1 |
-| 1 | 1.764,8 | 31,5 | 208,2 |
-| 2 | 1.721,9 | 40,2 | 174,0 |
-| 3 | 1.692,3 | 54,6 | 158,8 |
-| 5 | 1.631,4 | 79,7 | 123,0 |
-| 6,25 | 1.618,3 | 90,4 | 120,6 |
-| 8 | 1.584,0 | 108,0 | 103,9 |
-| 10 | 1.548,3 | 131,4 | 91,6 |
-| 15 | 1.488,1 | 180,3 | 80,3 |
-| 20 | 1.351,9 | 308,1 | 71,9 |
-| 25 | 1.204,0 | 441,8 | 57,7 |
+| 0 | 1.818,4 | 20,1 | 250,4 |
+| 0,5 | 1.797,7 | 22,7 | 232,4 |
+| 1 | 1.769,9 | 30,0 | 211,8 |
+| 2 | 1.734,9 | 37,9 | 184,7 |
+| 3 | 1.699,0 | 49,3 | 160,2 |
+| 5 | 1.634,7 | 77,3 | 123,8 |
+| 6,25 | 1.617,6 | 89,4 | 118,9 |
+| 7 | 1.599,1 | 101,8 | 112,8 |
+| 8 | 1.569,0 | 111,5 | 92,5 |
+| 10 | 1.559,2 | 121,0 | 92,1 |
+| 15 | 1.499,2 | 168,7 | 79,8 |
+| 20 | 1.361,3 | 297,2 | 70,4 |
+| 25 | 1.207,5 | 435,7 | 55,1 |
 
 ## O que a versão 1 errava
 
@@ -136,7 +139,8 @@ A versão 1 prometia falhar se alguma área se perdesse. Uma segunda leitura mos
 
 ## Limites
 
-- Floresta, satélites, nuvens e propriedades são inventados. Os percentuais são desta floresta, não do Brasil.
+- Floresta, satélites, nuvens e propriedades são inventados. Os percentuais são desta floresta, não do Brasil. Outra semente dá outros números e a mesma lição.
+- O último dígito pode mudar entre processadores. As formas ficam em uma grade de um milímetro para evitar isso, e o teste aceita 0,1 ha de diferença nos resultados medidos; contagens precisam ser iguais.
 - O recorte público confere a régua, não os alertas: 57 polígonos em um quadro pequeno.
 - Se um corte dentro de uma reserva é legal depende de fatos que não estão no mapa.
 - Com dados reais a verdade é desconhecida. A acurácia então exige amostras de referência, de campo ou de imagens melhores (Olofsson et al., 2014).

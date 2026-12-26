@@ -7,7 +7,7 @@
   "pipeline": ["Cut first and measure last: seven steps, and four of them can stop the run", "Data flow", "Read from top to bottom. Red boxes on the right are the reasons for a stop; no number is published then.", "Files are read, repaired, projected, filtered, joined, cut at borders and reconciled; errors stop the run."],
   "double": ["One clearing, two satellites: {added:.0f} ha when added, {joined:.0f} ha when joined", "Before and after", "The same ground on both sides; the real cut has {cut:.0f} ha. Orange: satellite A. Blue: satellite B. Mint: the joined area.", "Left: outlines of two satellites lie on top of each other. Right: one joined outline with a smaller area."],
   "slivers": ["{percent:.0f}% of the alerts are strips under 1 ha, most of them born when an image lands a few metres away", "Close-up of real study shapes", "Violet: strips reported around one clearing in a year. Mint: the real cut. Alerts under the 3 ha minimum add {extra:,.0f} ha to the reference.", "A clearing with a mint outline, and many thin violet strips along its edge."],
-  "minimum": ["At {best:g} ha the total is almost perfect, and {wrong:.0f} ha are wrong", "Measured results", "Red: real cuts that the report misses. Violet: reported ground that was never cleared. Where the lines meet they cancel each other: {reported:,.1f} ha against a truth of {truth:,.1f} ha.", "Two lines cross near 8 hectares: missed area grows with the minimum size, false area falls."],
+  "minimum": ["At {best:g} ha the total is almost perfect, and {wrong:.0f} ha are wrong", "Measured results", "Red: real cuts that the report misses. Violet: reported ground that was never cleared. Near the crossing they cancel each other: {reported:,.1f} ha against a truth of {truth:,.1f} ha.", "Two lines cross near 7 hectares: missed area grows with the minimum size, false area falls."],
   "maps": ["The wrong map adds {west:.0f}% in the far west and {south:.0f}% in the far south", "Measured results", "Area error of small squares against the ellipsoid. Mint: Brazil Albers, always at zero. Violet: UTM zone 22. Red: Web Mercator. Grey: square degrees.", "Two charts. UTM zone 22 grows from zero near 54 degrees west to the far west; Web Mercator grows to more than 40 percent at 33 degrees south."],
   "delay": ["A cut waits {dry:g} days for its alert in the dry months and {wet:g} in the wet ones", "Measured results", "Hectares really cleared that the report does not have yet, on each cut-off date. Grey: with clouds. Blue: the same satellites under a clear sky. The space between them is the price of clouds: {gap:.0f} ha on {date}. The waits are medians.", "Two lines over a year. The line with clouds is above the clear-sky line, most of all from December to March."],
   "axes": ["Swapped axes turn {official:.0f} ha into a believable {swapped:.0f} ha, unless the location is checked", "Failure and recovery (sequence)", "Read from top to bottom. Dashed red: the refusal. Dashed grey: the answer. The {count} polygons are public PRODES data; their service sends latitude first.", "The analyst sends a file with latitude first, the location check refuses it, the analyst swaps the axes and gets the official area."],
@@ -64,6 +64,8 @@
    ["Hidden by clouds on {delay[worst_date]}", "{delay[cloud_gap_ha]:.1f} ha"],
    ["Ground claimed by two properties", "{choices[shared_ha]:.1f} ha"],
    ["River sand that looks like a clearing", "{sandbank_ha:.1f} ha"],
+   ["Ten other forests: minimum size with the best total", "{other_forests[size_range][0]} to {other_forests[size_range][1]} ha"],
+   ["Ten other forests: wrong ground behind that total", "{other_forests[wrong_range_percent][0]:.1f}% to {other_forests[wrong_range_percent][1]:.1f}% of the truth"],
    ["PRODES clip: official area and ours", "{prodes[official_ha]:.2f} and {prodes[measured_ha]:.2f} ha"],
    ["The same clip with swapped axes", "{prodes[swapped_ha]:.2f} ha"]
   ],
@@ -71,7 +73,7 @@
  },
  "limits": [
   "An alert is not proof. This program measures shapes; it cannot know who cut, why, or with which permission.",
-  "Forest, satellites, clouds and properties are invented. The percentages belong to this forest, not to Brazil.",
+  "Forest, satellites, clouds and properties are invented. The percentages belong to this forest, not to Brazil; another seed gives other numbers and the same lesson.",
   "The PRODES clip checks the ruler, not the alerts: 57 polygons in one small box, with no owner data.",
   "Reserves are measured as shapes. Whether a cut inside one is legal depends on facts that are not in a map.",
   "With real data the truth is unknown. Accuracy then needs reference samples from the ground or from finer images.",

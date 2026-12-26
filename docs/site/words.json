@@ -60,8 +60,8 @@
  "Report": "Relatório",
  "total, outside, shared, dropped, repaired": "total, fora, comum, descartado, reparado",
  "At {best:g} ha the total is almost perfect, and {wrong:.0f} ha are wrong": "Com {best:g} ha o total é quase perfeito, e {wrong:.0f} ha estão errados",
- "Red: real cuts that the report misses. Violet: reported ground that was never cleared. Where the lines meet they cancel each other: {reported:,.1f} ha against a truth of {truth:,.1f} ha.": "Vermelho: cortes reais que o relatório não tem. Violeta: área relatada que nunca foi desmatada. Onde as linhas se encontram, os erros se cancelam: {reported:,.1f} ha contra uma verdade de {truth:,.1f} ha.",
- "Two lines cross near 8 hectares: missed area grows with the minimum size, false area falls.": "Duas linhas se cruzam perto de 8 hectares: a área que falta cresce com a área mínima, a área falsa cai.",
+ "Red: real cuts that the report misses. Violet: reported ground that was never cleared. Near the crossing they cancel each other: {reported:,.1f} ha against a truth of {truth:,.1f} ha.": "Vermelho: cortes reais que o relatório não tem. Violeta: área relatada que nunca foi desmatada. Perto do cruzamento, os erros se cancelam: {reported:,.1f} ha contra uma verdade de {truth:,.1f} ha.",
+ "Two lines cross near 7 hectares: missed area grows with the minimum size, false area falls.": "Duas linhas se cruzam perto de 7 hectares: a área que falta cresce com a área mínima, a área falsa cai.",
  "smallest alert that counts (ha)": "menor alerta que conta (ha)",
  "hectares": "hectares",
  "missed": "faltou",
@@ -235,7 +235,7 @@
  "Include a small public clip.": "Incluir um pequeno recorte público.",
  "An outside number checks the ruler.": "Um número de fora confere a régua.",
  "An alert is not proof. This program measures shapes; it cannot know who cut, why, or with which permission.": "Alerta não é prova. Este programa mede formas; ele não tem como saber quem cortou, por que, nem com qual autorização.",
- "Forest, satellites, clouds and properties are invented. The percentages belong to this forest, not to Brazil.": "Floresta, satélites, nuvens e propriedades são inventados. Os percentuais são desta floresta, não do Brasil.",
+ "Forest, satellites, clouds and properties are invented. The percentages belong to this forest, not to Brazil; another seed gives other numbers and the same lesson.": "Floresta, satélites, nuvens e propriedades são inventados. Os percentuais são desta floresta, não do Brasil; outra semente dá outros números e a mesma lição.",
  "The PRODES clip checks the ruler, not the alerts: 57 polygons in one small box, with no owner data.": "O recorte do PRODES confere a régua, não os alertas: 57 polígonos em um quadro pequeno, sem dados de proprietários.",
  "Reserves are measured as shapes. Whether a cut inside one is legal depends on facts that are not in a map.": "As reservas são medidas como formas. Se um corte dentro de uma delas é legal depende de fatos que não estão no mapa.",
  "With real data the truth is unknown. Accuracy then needs reference samples from the ground or from finer images.": "Com dados reais a verdade é desconhecida. A acurácia então exige amostras de referência, de campo ou de imagens melhores.",
@@ -417,5 +417,9 @@
  "Try it: you publish the number": "Experimente: você publica o número",
  "Counting lost forest without counting it twice": "Contar a floresta perdida sem contar duas vezes",
  "A report of deforested area can be wrong by a few hectares or by almost double, and look equally serious. This study measures the size of each mistake on a forest whose truth is known.": "Um relatório de área desmatada pode errar por poucos hectares ou por quase o dobro, e parecer igualmente sério. Este estudo mede o tamanho de cada erro em uma floresta cuja verdade é conhecida.",
- "The registry has this entry; the test here satisfies the type checker.": "O registro tem esta entrada; o teste aqui atende ao verificador de tipos."
+ "The registry has this entry; the test here satisfies the type checker.": "O registro tem esta entrada; o teste aqui atende ao verificador de tipos.",
+ "Ten other forests: minimum size with the best total": "Dez outras florestas: área mínima com o melhor total",
+ "{other_forests[size_range][0]} to {other_forests[size_range][1]} ha": "{other_forests[size_range][0]} a {other_forests[size_range][1]} ha",
+ "Ten other forests: wrong ground behind that total": "Dez outras florestas: área errada por trás desse total",
+ "{other_forests[wrong_range_percent][0]:.1f}% to {other_forests[wrong_range_percent][1]:.1f}% of the truth": "{other_forests[wrong_range_percent][0]:.1f}% a {other_forests[wrong_range_percent][1]:.1f}% da verdade"
 }

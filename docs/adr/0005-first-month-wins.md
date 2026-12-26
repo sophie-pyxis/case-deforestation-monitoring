@@ -19,7 +19,7 @@ Go through the months in order. Ground that an earlier month reported is not new
 
 ## Consequences
 
-- A late alert goes to the month in which it was seen, not to the month of the cut. In this study 33.1% of the seen ground lands in a later month.
+- A late alert goes to the month in which it was seen, not to the month of the cut. In this study 33.4% of the seen ground lands in a later month.
 - A month depends on the months before it, so a correction in August needs a new run from August.
 
 ## Time to change

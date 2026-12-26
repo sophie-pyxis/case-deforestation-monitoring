@@ -232,8 +232,8 @@ if (typeof document !== "undefined") {
 
     // Any change of a control gives a new answer.
     for (const name of ["day", "minimum", "rule", "projection", "show-truth", "show-alerts", "show-properties"]) find(name).addEventListener("input", show);
-    // At 8 hectares the total is almost perfect for the wrong reason.
-    find("trap").addEventListener("click", () => choose(0, 0, 8, data.days.length - 1));
+    // At 7 hectares the total is almost perfect for the wrong reason.
+    find("trap").addEventListener("click", () => choose(0, 0, 7, data.days.length - 1));
     // Back to the rules of this project.
     find("reset").addEventListener("click", () => choose(0, 0, 3, data.days.length - 1));
     // Less ground, more detail.

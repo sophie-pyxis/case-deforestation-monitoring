@@ -15,8 +15,8 @@ Usar Shapely, pyproj e NumPy. Ler GeoJSON com a biblioteca padrão.
 ## Opções recusadas
 
 - **DuckDB Spatial:** a extensão não vem no pacote Python. Ela é baixada na execução, o que quebra a promessa de testes sem internet. Aqui os dados cabem na memória.
-- **H3 para medir:** hexágonos seguem mal a borda. A mesma área fica em -13,60% na resolução 8, +4,24% na 9, +0,22% na 10 e +0,90% na 11. H3 serve para agrupar, não para uma área legal.
-- **GeoParquet:** os alertas ocupam 32 KB em vez de 103 KB. O pyarrow ocupa 134 MB. É uma boa troca para milhões de linhas, e ruim aqui.
+- **H3 para medir:** hexágonos seguem mal a borda. A mesma área fica em -9,16% na resolução 8, +6,56% na 9, +0,90% na 10 e +0,75% na 11. H3 serve para agrupar, não para uma área legal.
+- **GeoParquet:** os alertas ocupam 32 KB em vez de 102 KB. O pyarrow ocupa 134 MB. É uma boa troca para milhões de linhas, e ruim aqui.
 - **GeoPandas:** cômodo, mas escondeu dois defeitos da versão 1, porque linhas sem mês ou sem forma eram descartadas em silêncio.
 
 ## Consequências

@@ -56,7 +56,7 @@ PROJECTIONS = {
     "Square degrees": "",
 }
 # The minimum sizes offered to the reader, in hectares.
-MINIMUMS = (0.0, 1.0, 3.0, 6.25, 8.0, 10.0, 25.0)
+MINIMUMS = (0.0, 1.0, 3.0, 6.25, 7.0, 10.0, 25.0)
 # The reference keeps alerts of 3 ha or more.
 REFERENCE_MIN = 3.0
 # Cut-off days offered to the reader: every two weeks.
@@ -157,7 +157,7 @@ def _minimum_curve(world: World, sightings: list[Sighting]) -> list[dict[str, fl
     # One line for each minimum.
     curve: list[dict[str, float]] = []
     # More steps than the simulator, for a smooth line.
-    for minimum in (0.0, 0.5, 1.0, 2.0, 3.0, 5.0, 6.25, 8.0, 10.0, 15.0, 20.0, 25.0):
+    for minimum in (0.0, 0.5, 1.0, 2.0, 3.0, 5.0, 6.25, 7.0, 8.0, 10.0, 15.0, 20.0, 25.0):
         # What the reader of the report would see.
         seen = _joined(sightings, DAYS, minimum)
         # Real ground that is not in the report.
@@ -168,6 +168,48 @@ def _minimum_curve(world: World, sightings: list[Sighting]) -> list[dict[str, fl
         curve.append({"minimum": minimum, "reported": _r(_ha(seen)), "missed": _r(missed), "false": _r(false)})
     # Ready for a chart.
     return curve
+
+
+# One forest could be a lucky case, so the central finding is repeated in ten others.
+def _other_forests(count: int = 10) -> dict[str, Any]:
+    """Look for the misleading minimum size in several synthetic forests."""
+    # Size, distance of the total from the truth, and wrong ground, for each forest.
+    sizes, gaps, wrongs = [], [], []
+    # Every seed gives other cuts, other clouds and other position errors.
+    for seed in range(1, count + 1):
+        # A new forest and a new year of observation.
+        world = make_world(seed)
+        # The satellites get their own numbers.
+        sightings, truth = watch_all(world, seed), world.truth(DAYS)
+        # One line for each whole number of hectares.
+        lines = []
+        # The range in which monitoring systems choose their minimum.
+        for size in range(1, 11):
+            # The report that this minimum would give.
+            seen = _joined(sightings, DAYS, size)
+            # Both kinds of wrong ground together.
+            wrong = _ha(shapely.symmetric_difference(truth, seen))
+            # The distance comes first, so min() finds the best total.
+            lines.append((abs(_ha(seen) - _ha(truth)) / _ha(truth), size, wrong / _ha(truth)))
+        # The most convincing report of this forest.
+        gap, size, wrong = min(lines)
+        # Percent is easier to compare between forests of different sizes.
+        gaps.append(_r(100 * gap, 2))
+        # The size that misleads in this forest.
+        sizes.append(size)
+        # Wrong ground that the convincing total hides.
+        wrongs.append(_r(100 * wrong))
+    # Ranges show how far one forest may be trusted.
+    return {
+        # How many forests were tried.
+        "count": count,
+        # Smallest and largest misleading minimum, in hectares.
+        "size_range": [min(sizes), max(sizes)],
+        # The worst of the convincing totals, in percent from the truth.
+        "largest_gap_percent": max(gaps),
+        # Wrong ground behind these totals, in percent of the truth.
+        "wrong_range_percent": [min(wrongs), max(wrongs)],
+    }
 
 
 # Lateness has two causes: the calendar of the satellite and the clouds.
@@ -410,6 +452,8 @@ def study(clip: Path) -> tuple[dict[str, Any], dict[str, Any]]:
         "choices": _choices(world, alerts),
         # The two errors of the minimum size.
         "minimum": _minimum_curve(world, sightings),
+        # The same question in other forests.
+        "other_forests": _other_forests(),
         # Lateness and clouds.
         "delay": _delays(world, sightings, clear),
         # Map errors across the country.

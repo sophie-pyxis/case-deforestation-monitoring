@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 512" width="760" role="img" aria-labelledby="minimum-t minimum-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="minimum-t">Com 8 ha o total é quase perfeito, e 212 ha estão errados</title>
-<desc id="minimum-d">Duas linhas se cruzam perto de 8 hectares: a área que falta cresce com a área mínima, a área falsa cai.</desc>
+<title id="minimum-t">Com 7 ha o total é quase perfeito, e 215 ha estão errados</title>
+<desc id="minimum-d">Duas linhas se cruzam perto de 7 hectares: a área que falta cresce com a área mínima, a área falsa cai.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
 .breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
@@ -10,7 +10,7 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="512" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Com 8 ha o total é quase perfeito, e 212 ha estão errados</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Com 7 ha o total é quase perfeito, e 215 ha estão errados</text>
 <g transform="translate(0 54)">
 <line x1="70" y1="330" x2="720" y2="330" stroke="#2a3036"/>
 <line x1="70" y1="272" x2="720" y2="272" stroke="#2a3036"/>
@@ -32,16 +32,16 @@
 <text x="720" y="350" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">25</text>
 <text x="395" y="372" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">menor alerta que conta (ha)</text>
 <text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">hectares</text>
-<path d="M70.0 316.3L83.0 313.9L96.0 309.7L122.0 304.1L148.0 294.8L200.0 278.6L232.5 271.7L278.0 260.4L330.0 245.3L460.0 213.8L590.0 131.4L720.0 45.3" fill="none" stroke="#f87171" stroke-width="2.6"/>
-<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 316.3L83.0 313.9L96.0 309.7L122.0 304.1L148.0 294.8L200.0 278.6L232.5 271.7L278.0 260.4L330.0 245.3L460.0 213.8L590.0 131.4L720.0 45.3"/></circle>
-<path d="M70.0 171.0L83.0 183.0L96.0 195.8L122.0 217.9L148.0 227.7L200.0 250.7L232.5 252.3L278.0 263.0L330.0 271.0L460.0 278.3L590.0 283.7L720.0 292.8" fill="none" stroke="#c084fc" stroke-width="2.6"/>
-<circle class="dot" r="4.2" fill="#c084fc" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 171.0L83.0 183.0L96.0 195.8L122.0 217.9L148.0 227.7L200.0 250.7L232.5 252.3L278.0 263.0L330.0 271.0L460.0 278.3L590.0 283.7L720.0 292.8"/></circle>
-<circle cx="278" cy="260" r="13" fill="none" stroke="#facc15" stroke-width="3"/>
+<path d="M70.0 317.0L83.0 315.4L96.0 310.7L122.0 305.6L148.0 298.2L200.0 280.2L232.5 272.4L252.0 264.4L278.0 258.1L330.0 252.0L460.0 221.3L590.0 138.5L720.0 49.2" fill="none" stroke="#f87171" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 317.0L83.0 315.4L96.0 310.7L122.0 305.6L148.0 298.2L200.0 280.2L232.5 272.4L252.0 264.4L278.0 258.1L330.0 252.0L460.0 221.3L590.0 138.5L720.0 49.2"/></circle>
+<path d="M70.0 168.6L83.0 180.2L96.0 193.5L122.0 211.0L148.0 226.8L200.0 250.2L232.5 253.4L252.0 257.3L278.0 270.4L330.0 270.6L460.0 278.6L590.0 284.6L720.0 294.5" fill="none" stroke="#c084fc" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#c084fc" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 168.6L83.0 180.2L96.0 193.5L122.0 211.0L148.0 226.8L200.0 250.2L232.5 253.4L252.0 257.3L278.0 270.4L330.0 270.6L460.0 278.6L590.0 284.6L720.0 294.5"/></circle>
+<circle cx="252" cy="264" r="13" fill="none" stroke="#facc15" stroke-width="3"/>
 <text x="530" y="150" font-size="14" font-weight="700" fill="#f87171" text-anchor="end">faltou</text>
 <text x="90" y="150" font-size="14" font-weight="700" fill="#c084fc" text-anchor="start">nunca desmatado</text>
-<text x="278" y="220.4" font-size="14" font-weight="700" fill="#facc15" text-anchor="middle">aqui os erros se cancelam</text>
+<text x="252" y="224.396" font-size="14" font-weight="700" fill="#facc15" text-anchor="middle">aqui os erros se cancelam</text>
 </g>
 <line x1="20" y1="458" x2="740" y2="458" stroke="#2a3036"/>
 <text x="20" y="478" font-size="13" fill="#b9c3ca">Resultados medidos. Vermelho: cortes reais que o relatório não tem. Violeta: área relatada que nunca foi</text>
-<text x="20" y="496" font-size="13" fill="#b9c3ca">desmatada. Onde as linhas se encontram, os erros se cancelam: 1.584,0 ha contra uma verdade de 1.588,1 ha.</text>
+<text x="20" y="496" font-size="13" fill="#b9c3ca">desmatada. Perto do cruzamento, os erros se cancelam: 1.599,1 ha contra uma verdade de 1.588,1 ha.</text>
 </svg>

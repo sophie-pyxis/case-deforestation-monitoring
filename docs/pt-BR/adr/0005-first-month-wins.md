@@ -19,7 +19,7 @@ Percorrer os meses em ordem. Área que um mês anterior já relatou não é nova
 
 ## Consequências
 
-- Um alerta atrasado entra no mês em que foi visto, não no mês do corte. Neste estudo, 33,1% da área vista cai em um mês posterior.
+- Um alerta atrasado entra no mês em que foi visto, não no mês do corte. Neste estudo, 33,4% da área vista cai em um mês posterior.
 - Um mês depende dos anteriores; uma correção em agosto exige nova execução a partir de agosto.
 
 ## Hora de mudar

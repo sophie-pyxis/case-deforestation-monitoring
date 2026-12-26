@@ -35,7 +35,7 @@ from .measure import polygons
 from .projection import HECTARE
 
 # The forest and its size.
-from .world import DAYS, HEIGHT, WIDTH, World
+from .world import DAYS, HEIGHT, WIDTH, World, steady
 
 # Share of the sky that is cloudy in each month, August first; invented, with a wet season in the middle.
 CLOUD = (0.15, 0.25, 0.45, 0.60, 0.72, 0.78, 0.78, 0.72, 0.58, 0.35, 0.18, 0.12)
@@ -123,18 +123,18 @@ def watch(world: World, sensor: Sensor, rng: random.Random, clear_sky: bool = Fa
         bare = shapely.union_all([world.truth(day), *sand])
         # Without clouds everything is visible.
         visible = bare if clear_sky else shapely.difference(bare, sky)
-        # The outline loses its small details.
-        blurred = shapely.make_valid(shapely.simplify(visible, sensor.blur))
+        # Small details are lost; simplify starts at the first point, so the shape must be steady.
+        blurred = shapely.make_valid(shapely.simplify(steady(visible), sensor.blur))
         # The whole image moves together.
         seen = shapely.affinity.translate(blurred, *shift)
         # Edges that moved leave thin strips here: these are the sliver polygons.
-        new = polygons(np.array([shapely.difference(seen, sent)], dtype=object))
+        new = polygons(np.array([steady(shapely.difference(steady(seen), sent))], dtype=object))
         # A satellite cannot see less than about one tenth of a hectare.
         found = [part for part in new if shapely.area(part) >= 0.1 * HECTARE]
         # Each separate part is one alert.
         alerts += [Sighting(f"{sensor.name}-{day}-{n}", day, part) for n, part in enumerate(found)]
         # Remember what was sent.
-        sent = shapely.union_all([sent, *found])
+        sent = steady(shapely.union_all([sent, *found]))
     # The list is ready for the analyst.
     return alerts
 

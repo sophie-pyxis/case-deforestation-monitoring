@@ -18,7 +18,7 @@ Leia primeiro o README. Use o [simulador](https://sophie-pyxis.github.io/case-de
 
 | Pergunta | Uma boa resposta contém |
 |---|---|
-| O total difere da verdade em 0,3%. O sistema é bom? | Ainda não se sabe. Pede a área que falta e a área falsa em separado, porque erros de sinais opostos se cancelam. |
+| O total difere da verdade em 0,7%. O sistema é bom? | Ainda não se sabe. Pede a área que falta e a área falsa em separado, porque erros de sinais opostos se cancelam. |
 | Como você escolhe a área mínima do alerta? | Mostra as duas curvas, pergunta quanto custam um corte perdido e uma visita inútil, e não ajusta o tamanho até o total ficar bonito. |
 | Como você rodaria isto para o país inteiro todo dia? | Células de grade, um índice, fechamento por célula e da soma, e um plano para polígonos na borda das células. Mede antes de contratar um banco. |
 | Uma correção de agosto chega em outubro. O que muda? | Todos os meses a partir de agosto, porque vale o primeiro mês. Guarda a versão publicada e explica a diferença. |

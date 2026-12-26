@@ -6,7 +6,7 @@
 
 ## Context
 
-An alert that crosses a border touches two municipalities. Measured before the cut, each one receives the whole alert. In this study that adds 24.9% to the reference.
+An alert that crosses a border touches two municipalities. Measured before the cut, each one receives the whole alert. In this study that adds 24.8% to the reference.
 
 ## Decision
 

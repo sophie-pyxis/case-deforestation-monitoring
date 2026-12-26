@@ -3,8 +3,8 @@
  "clearings": 64,
  "sandbank_ha": 20.5,
  "choices": {
-  "reference_ha": 1692.3,
-  "reference_alerts": 133,
+  "reference_ha": 1699.0,
+  "reference_alerts": 132,
   "outside_ha": 0.9,
   "projection_percent": {
    "Equal area (Brazil Albers)": 0.0,
@@ -16,275 +16,293 @@
   "projection_ha": {
    "Equal area (Brazil Albers)": 0.0,
    "UTM zone 22": 3.2,
-   "UTM zone 23": 39.7,
-   "Web Mercator": 87.3,
-   "Square degrees": 48.5
+   "UTM zone 23": 39.9,
+   "Web Mercator": 87.7,
+   "Square degrees": 48.7
   },
-  "added_ha": 3146.9,
-  "whole_ha": 2113.7,
+  "added_ha": 3151.7,
+  "whole_ha": 2120.9,
   "shared_ha": 39.9,
-  "in_reserve_ha": 567.0,
-  "no_minimum_ha": 1813.5,
-  "no_minimum_alerts": 571,
-  "under_one_ha_alerts": 359,
+  "in_reserve_ha": 569.4,
+  "no_minimum_ha": 1818.4,
+  "no_minimum_alerts": 554,
+  "under_one_ha_alerts": 342,
   "ranking": [
    [
     "M1",
-    1119.0,
-    6.25
+    1119.9,
+    6.26
    ],
    [
     "M2",
-    349.4,
-    2.27
+    354.3,
+    2.3
    ],
    [
     "M3",
-    222.9,
-    2.25
+    223.8,
+    2.26
    ]
   ]
  },
  "minimum": [
   {
    "minimum": 0.0,
-   "reported": 1813.5,
-   "missed": 21.3,
-   "false": 246.7
+   "reported": 1818.4,
+   "missed": 20.1,
+   "false": 250.4
   },
   {
    "minimum": 0.5,
-   "reported": 1791.1,
-   "missed": 25.0,
-   "false": 228.1
+   "reported": 1797.7,
+   "missed": 22.7,
+   "false": 232.4
   },
   {
    "minimum": 1.0,
-   "reported": 1764.8,
-   "missed": 31.5,
-   "false": 208.2
+   "reported": 1769.9,
+   "missed": 30.0,
+   "false": 211.8
   },
   {
    "minimum": 2.0,
-   "reported": 1721.9,
-   "missed": 40.2,
-   "false": 174.0
+   "reported": 1734.9,
+   "missed": 37.9,
+   "false": 184.7
   },
   {
    "minimum": 3.0,
-   "reported": 1692.3,
-   "missed": 54.6,
-   "false": 158.8
+   "reported": 1699.0,
+   "missed": 49.3,
+   "false": 160.2
   },
   {
    "minimum": 5.0,
-   "reported": 1631.4,
-   "missed": 79.7,
-   "false": 123.0
+   "reported": 1634.7,
+   "missed": 77.3,
+   "false": 123.8
   },
   {
    "minimum": 6.25,
-   "reported": 1618.3,
-   "missed": 90.4,
-   "false": 120.6
+   "reported": 1617.6,
+   "missed": 89.4,
+   "false": 118.9
+  },
+  {
+   "minimum": 7.0,
+   "reported": 1599.1,
+   "missed": 101.8,
+   "false": 112.8
   },
   {
    "minimum": 8.0,
-   "reported": 1584.0,
-   "missed": 108.0,
-   "false": 103.9
+   "reported": 1569.0,
+   "missed": 111.5,
+   "false": 92.5
   },
   {
    "minimum": 10.0,
-   "reported": 1548.3,
-   "missed": 131.4,
-   "false": 91.6
+   "reported": 1559.2,
+   "missed": 121.0,
+   "false": 92.1
   },
   {
    "minimum": 15.0,
-   "reported": 1488.1,
-   "missed": 180.3,
-   "false": 80.3
+   "reported": 1499.2,
+   "missed": 168.7,
+   "false": 79.8
   },
   {
    "minimum": 20.0,
-   "reported": 1351.9,
-   "missed": 308.1,
-   "false": 71.9
+   "reported": 1361.3,
+   "missed": 297.2,
+   "false": 70.4
   },
   {
    "minimum": 25.0,
-   "reported": 1204.0,
-   "missed": 441.8,
-   "false": 57.7
+   "reported": 1207.5,
+   "missed": 435.7,
+   "false": 55.1
   }
  ],
+ "other_forests": {
+  "count": 10,
+  "size_range": [
+   3,
+   8
+  ],
+  "largest_gap_percent": 0.68,
+  "wrong_range_percent": [
+   14.3,
+   18.4
+  ]
+ },
  "delay": {
   "median_days_dry": 6.5,
-  "median_days_wet": 13,
+  "median_days_wet": 13.0,
   "longest_days": 62,
-  "never_seen": 17,
-  "later_month_percent": 33.1,
+  "never_seen": 16,
+  "later_month_percent": 33.4,
   "worst_day": 154,
   "worst_date": "2026-01-02",
-  "cloud_gap_ha": 64.1,
-  "worst_missing_ha": 77.5,
+  "cloud_gap_ha": 63.5,
+  "worst_missing_ha": 76.6,
   "curve": [
    {
     "day": 14,
     "truth": 96.1,
-    "missing": 85.0,
-    "missing_clear": 43.5
+    "missing": 85.1,
+    "missing_clear": 43.4
    },
    {
     "day": 28,
     "truth": 191.4,
-    "missing": 54.2,
-    "missing_clear": 6.3
+    "missing": 54.3,
+    "missing_clear": 6.1
    },
    {
     "day": 42,
     "truth": 256.6,
-    "missing": 39.1,
-    "missing_clear": 6.5
+    "missing": 39.3,
+    "missing_clear": 6.1
    },
    {
     "day": 56,
     "truth": 322.0,
-    "missing": 69.6,
-    "missing_clear": 37.2
+    "missing": 69.7,
+    "missing_clear": 36.7
    },
    {
     "day": 70,
     "truth": 545.1,
-    "missing": 37.6,
-    "missing_clear": 8.8
+    "missing": 37.2,
+    "missing_clear": 8.4
    },
    {
     "day": 84,
     "truth": 579.1,
-    "missing": 61.8,
-    "missing_clear": 10.5
+    "missing": 61.0,
+    "missing_clear": 10.0
    },
    {
     "day": 98,
     "truth": 685.5,
-    "missing": 121.0,
-    "missing_clear": 114.5
+    "missing": 120.5,
+    "missing_clear": 113.9
    },
    {
     "day": 112,
     "truth": 705.7,
-    "missing": 66.9,
-    "missing_clear": 32.8
+    "missing": 65.9,
+    "missing_clear": 32.7
    },
    {
     "day": 126,
     "truth": 763.2,
-    "missing": 91.2,
-    "missing_clear": 70.6
+    "missing": 90.7,
+    "missing_clear": 70.4
    },
    {
     "day": 140,
     "truth": 772.9,
-    "missing": 57.2,
-    "missing_clear": 17.2
+    "missing": 56.2,
+    "missing_clear": 16.9
    },
    {
     "day": 154,
     "truth": 800.1,
-    "missing": 77.5,
-    "missing_clear": 13.4
+    "missing": 76.6,
+    "missing_clear": 13.1
    },
    {
     "day": 168,
     "truth": 800.1,
-    "missing": 73.4,
-    "missing_clear": 13.4
+    "missing": 72.3,
+    "missing_clear": 13.1
    },
    {
     "day": 182,
     "truth": 800.1,
-    "missing": 49.1,
-    "missing_clear": 13.4
+    "missing": 48.0,
+    "missing_clear": 13.1
    },
    {
     "day": 196,
     "truth": 808.2,
-    "missing": 57.2,
-    "missing_clear": 21.5
+    "missing": 56.1,
+    "missing_clear": 21.2
    },
    {
     "day": 210,
     "truth": 837.6,
-    "missing": 54.3,
-    "missing_clear": 16.1
+    "missing": 53.1,
+    "missing_clear": 15.5
    },
    {
     "day": 224,
     "truth": 864.1,
-    "missing": 73.5,
-    "missing_clear": 20.4
+    "missing": 72.5,
+    "missing_clear": 19.8
    },
    {
     "day": 238,
     "truth": 864.1,
-    "missing": 43.5,
-    "missing_clear": 20.0
+    "missing": 42.4,
+    "missing_clear": 19.4
    },
    {
     "day": 252,
     "truth": 877.6,
-    "missing": 40.0,
-    "missing_clear": 32.7
+    "missing": 37.4,
+    "missing_clear": 30.6
    },
    {
     "day": 266,
     "truth": 914.9,
-    "missing": 58.5,
-    "missing_clear": 28.7
+    "missing": 56.0,
+    "missing_clear": 26.6
    },
    {
     "day": 280,
     "truth": 917.3,
-    "missing": 32.1,
-    "missing_clear": 27.2
+    "missing": 29.4,
+    "missing_clear": 25.1
    },
    {
     "day": 294,
     "truth": 946.2,
-    "missing": 42.1,
-    "missing_clear": 28.1
+    "missing": 37.8,
+    "missing_clear": 26.2
    },
    {
     "day": 308,
     "truth": 946.2,
-    "missing": 42.1,
-    "missing_clear": 28.1
+    "missing": 37.8,
+    "missing_clear": 26.2
    },
    {
     "day": 322,
     "truth": 1279.1,
-    "missing": 300.3,
-    "missing_clear": 298.2
+    "missing": 295.9,
+    "missing_clear": 296.2
    },
    {
     "day": 336,
     "truth": 1336.7,
-    "missing": 103.6,
-    "missing_clear": 87.2
+    "missing": 99.1,
+    "missing_clear": 84.9
    },
    {
     "day": 350,
     "truth": 1545.6,
-    "missing": 208.3,
-    "missing_clear": 206.8
+    "missing": 203.9,
+    "missing_clear": 204.6
    },
    {
     "day": 364,
     "truth": 1588.1,
-    "missing": 54.6,
-    "missing_clear": 52.9
+    "missing": 49.3,
+    "missing_clear": 50.2
    }
   ]
  },

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 512" width="760" role="img" aria-labelledby="double-t double-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
-<title id="double-t">One clearing, two satellites: 103 ha when added, 54 ha when joined</title>
+<title id="double-t">One clearing, two satellites: 101 ha when added, 52 ha when joined</title>
 <desc id="double-d">Left: outlines of two satellites lie on top of each other. Right: one joined outline with a smaller area.</desc>
 <style>
 .wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
@@ -10,13 +10,13 @@
 @media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
 </style>
 <rect width="760" height="512" rx="18" fill="#0b0d0e"/>
-<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">One clearing, two satellites: 103 ha when added, 54 ha when joined</text>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">One clearing, two satellites: 101 ha when added, 52 ha when joined</text>
 <g transform="translate(0 54)">
-<text x="190" y="20" font-size="15" font-weight="700" fill="#f87171" text-anchor="middle">Added: 103 ha</text>
-<text x="570" y="20" font-size="15" font-weight="700" fill="#6ee7b7" text-anchor="middle">Joined: 54 ha</text>
-<path d="M106.3 323.9L38.6 274.4L40.0 243.4L53.2 203.5L102.7 268.1L139.3 296.2L106.3 323.9ZM229.8 279.9L212.5 292.1L169.1 303.6L146.8 295.5L112.7 324.5L108.9 321.7L139.3 296.2L102.7 268.1L58.9 211.0L68.6 185.5L91.6 164.0L152.2 140.2L158.7 124.5L189.8 108.0L193.9 90.1L209.0 103.3L221.9 100.9L237.5 130.5L285.0 159.6L306.8 153.2L317.4 173.3L317.5 191.5L338.6 240.0L323.2 269.7L315.4 277.9L292.5 272.0L271.2 282.4L229.8 279.9Z" fill-rule="evenodd" class="wave" fill="#fb923c" fill-opacity=".38" stroke="#fb923c" stroke-width="2"/>
-<path d="M166.9 307.0L144.7 298.9L110.5 327.9L42.8 278.4L44.1 247.4L66.4 188.9L150.0 143.6L191.7 93.5L282.8 163.0L304.6 156.6L315.2 176.7L336.4 243.4L313.2 281.3L166.9 307.0ZM46.7 237.8L69.0 179.4L152.6 134.1L194.3 84.0L285.4 153.5L307.2 147.1L317.8 167.2L339.0 233.9L335.5 240.6L315.2 176.7L304.6 156.6L282.8 163.0L191.7 93.5L150.0 143.6L66.4 188.9L46.6 241.0L46.7 237.8Z" fill-rule="evenodd" class="wave" fill="#38bdf8" fill-opacity=".38" stroke="#38bdf8" stroke-width="2"/>
-<path d="M420.0 243.4L433.2 203.5L437.6 209.3L449.0 179.4L463.6 171.4L471.6 164.0L492.5 155.8L532.6 134.1L536.9 128.9L538.7 124.5L542.0 122.7L574.3 84.0L597.5 101.7L601.9 100.9L605.5 107.8L665.4 153.5L687.2 147.1L697.8 167.2L719.0 233.9L717.3 237.1L718.6 240.0L703.2 269.7L695.4 277.9L695.3 277.9L693.2 281.3L546.9 307.0L524.7 298.9L490.5 327.9L422.8 278.4L422.8 277.5L418.6 274.4L420.0 243.4ZM706.5 212.2L706.5 212.2L697.4 183.7L697.4 183.7L706.5 212.2Z" fill-rule="evenodd" fill="#6ee7b7" fill-opacity=".35" stroke="#6ee7b7" stroke-width="2.4"/>
+<text x="190" y="20" font-size="15" font-weight="700" fill="#f87171" text-anchor="middle">Added: 101 ha</text>
+<text x="570" y="20" font-size="15" font-weight="700" fill="#6ee7b7" text-anchor="middle">Joined: 52 ha</text>
+<path d="M38.6 274.4L40.0 243.4L53.2 203.5L102.7 268.1L139.3 296.2L106.3 323.9L38.6 274.4ZM58.9 211.0L68.6 185.5L91.6 164.0L152.2 140.2L158.7 124.5L189.8 108.0L193.9 90.1L209.0 103.3L221.9 100.9L237.5 130.5L285.0 159.6L306.8 153.2L338.6 240.0L315.4 277.9L292.5 272.0L271.2 282.4L229.8 279.9L212.5 292.1L169.1 303.6L146.8 295.5L112.7 324.5L108.9 321.7L139.3 296.2L102.7 268.1L58.9 211.0Z" fill-rule="evenodd" class="wave" fill="#fb923c" fill-opacity=".38" stroke="#fb923c" stroke-width="2"/>
+<path d="M42.8 278.4L66.4 188.9L150.0 143.6L191.7 93.5L282.8 163.0L304.6 156.6L336.4 243.4L313.2 281.3L227.6 283.3L166.9 307.0L144.7 298.9L110.5 327.9L42.8 278.4ZM66.5 188.9L69.0 179.4L152.6 134.1L194.3 84.0L285.4 153.5L307.2 147.1L339.0 233.9L335.2 240.1L304.6 156.6L282.8 163.0L191.7 93.5L150.0 143.6L66.5 188.9Z" fill-rule="evenodd" class="wave" fill="#38bdf8" fill-opacity=".38" stroke="#38bdf8" stroke-width="2"/>
+<path d="M433.2 203.5L438.9 211.0L444.4 196.6L446.4 188.9L446.5 188.9L449.0 179.4L463.6 171.4L471.6 164.0L492.5 155.8L532.6 134.1L536.9 128.9L538.7 124.5L542.0 122.7L574.3 84.0L597.5 101.7L601.9 100.9L605.5 107.8L665.4 153.5L687.2 147.1L719.0 233.9L717.4 236.6L718.6 240.0L695.4 277.9L695.3 277.9L693.2 281.3L651.4 282.2L651.2 282.4L650.0 282.3L607.6 283.3L601.8 285.5L592.5 292.1L569.2 298.3L546.9 307.0L524.7 298.9L490.5 327.9L422.8 278.4L423.0 277.6L418.6 274.4L420.0 243.4L433.2 203.5ZM447.5 188.3L447.5 188.3L446.5 188.9L447.5 188.3Z" fill-rule="evenodd" fill="#6ee7b7" fill-opacity=".35" stroke="#6ee7b7" stroke-width="2.4"/>
 </g>
 <line x1="20" y1="458" x2="740" y2="458" stroke="#2a3036"/>
 <text x="20" y="478" font-size="13" fill="#b9c3ca">Before and after. The same ground on both sides; the real cut has 49 ha. Orange: satellite A. Blue: satellite B. Mint:</text>

@@ -44,7 +44,7 @@ A run writes nothing until the end, so a refused run leaves nothing to clean. Co
 
 ### The trap of the minimum size
 
-![Missed and false hectares cross near 8 hectares](img/minimum.svg)
+![Missed and false hectares cross near 7 hectares](img/minimum.svg)
 
 ### The life of an alert
 
@@ -61,7 +61,7 @@ An attribute without evidence is a wish.
 | Correct place | Borders bend, old datums move, axes are checked | `test_a_long_border_stays_on_its_parallel`, `test_an_old_datum_is_moved_and_not_ignored`, `test_swapped_axes_are_refused` |
 | No double counting | Alerts are joined, and the first month wins | `test_overlapping_alerts_count_once`, `test_ground_seen_in_two_months_belongs_to_the_first` |
 | Speed | Spatial index and small parts | 6,000 alerts and 99 places in under 2 s on an Apple M4; version 1 took 30.7 s |
-| Repeatable | Fixed seeds, locked packages | `test_the_committed_results_are_what_the_study_gives` |
+| Repeatable | Fixed seeds, locked packages, and shapes on a grid of one millimetre | `test_the_committed_results_are_what_the_study_gives`; ARM and x86 gave identical files on macOS |
 | Privacy | No owner, no register, no identifiable property | `test_the_public_clip_has_no_owner_or_property_fields` |
 | Isolation | No network in the package; tests refuse other hosts | `test_the_suite_cannot_leave_this_computer` |
 

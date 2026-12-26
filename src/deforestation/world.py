@@ -51,8 +51,20 @@ RESERVE = 0.80
 # Share of a year's clearings that start in each month, August first; most fall in the dry season.
 SEASON = (16, 15, 9, 5, 3, 2, 2, 3, 5, 10, 14, 16)
 
+# Processors differ in the last digits of a decimal number; one millimetre is far above that noise.
+GRID = 0.001
+
 # A shorter name for a position in metres.
 type Point = tuple[float, float]
+
+
+# Later steps depend on the first point of an outline, so that point must be the same on every computer.
+def steady(shape: BaseGeometry) -> BaseGeometry:
+    """Put a shape on a grid of one millimetre, with its parts and points in a fixed order."""
+    # The grid removes the noise; normalize then sorts parts and chooses the first point.
+    fixed: BaseGeometry = shapely.normalize(shapely.set_precision(shape, GRID))
+    # Two processors now hold the same shape.
+    return fixed
 
 
 # The record of one real cut.
@@ -224,7 +236,7 @@ def make_world(seed: int = 7, clearings: int = 64) -> World:
         # Many small cuts and few large ones, between 0.6 and 260 hectares.
         size = min(260.0, max(0.6, rng.lognormvariate(2.4, 1.5)))
         # Only the part on free ground inside the study area.
-        shape = shapely.difference(shapely.intersection(blob(centre, size, rng), frame), taken)
+        shape = steady(shapely.difference(shapely.intersection(blob(centre, size, rng), frame), taken))
         # A cut that fell on taken ground does not exist.
         if shape.area > 0:
             # Its area is exact, because we drew it.
@@ -234,11 +246,11 @@ def make_world(seed: int = 7, clearings: int = 64) -> World:
     # Three sandbanks at the edge of the river, which no one has cleared.
     banks = [blob((x + 60, y + 100), rng.uniform(4, 11), rng) for x, y in (bed[20], bed[62], bed[101])]
     # They must not touch a real cut, or truth and false alarm would mix.
-    sand = tuple(shapely.difference(bank, shapely.union_all([c.shape for c in cuts])) for bank in banks)
+    sand = tuple(steady(shapely.difference(bank, shapely.union_all([c.shape for c in cuts]))) for bank in banks)
     # Properties and reserves are made together.
     whole, reserve = _properties(rng)
     # The record is complete.
-    return World(river, roads, _municipalities(rng), whole, reserve, tuple(cuts), sand)
+    return World(steady(river), roads, _municipalities(rng), whole, reserve, tuple(cuts), sand)
 
 
 # The pipeline must receive what a supplier sends: degrees, not our private metres.

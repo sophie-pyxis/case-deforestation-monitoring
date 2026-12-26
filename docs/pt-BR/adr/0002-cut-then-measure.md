@@ -6,7 +6,7 @@
 
 ## Contexto
 
-Um alerta que cruza a divisa toca dois municípios. Medido antes do recorte, cada um recebe o alerta inteiro. Neste estudo isso soma 24,9% à referência.
+Um alerta que cruza a divisa toca dois municípios. Medido antes do recorte, cada um recebe o alerta inteiro. Neste estudo isso soma 24,8% à referência.
 
 ## Decisão
 

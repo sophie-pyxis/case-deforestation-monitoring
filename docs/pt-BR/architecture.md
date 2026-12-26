@@ -44,7 +44,7 @@ A execução só grava no fim, então uma execução recusada não deixa nada pa
 
 ### A armadilha da área mínima
 
-![Hectares que faltam e hectares falsos se cruzam perto de 8 hectares](../img/pt/minimum.svg)
+![Hectares que faltam e hectares falsos se cruzam perto de 7 hectares](../img/pt/minimum.svg)
 
 ### A vida de um alerta
 
@@ -61,7 +61,7 @@ Atributo sem evidência é desejo.
 | Lugar correto | Divisas se curvam, datums antigos são convertidos, eixos são conferidos | `test_a_long_border_stays_on_its_parallel`, `test_an_old_datum_is_moved_and_not_ignored`, `test_swapped_axes_are_refused` |
 | Sem contagem dupla | Alertas são unidos, e vale o primeiro mês | `test_overlapping_alerts_count_once`, `test_ground_seen_in_two_months_belongs_to_the_first` |
 | Velocidade | Índice espacial e partes pequenas | 6.000 alertas e 99 lugares em menos de 2 s em um Apple M4; a versão 1 levou 30,7 s |
-| Repetível | Sementes fixas, pacotes travados | `test_the_committed_results_are_what_the_study_gives` |
+| Repetível | Sementes fixas, pacotes travados e formas em uma grade de um milímetro | `test_the_committed_results_are_what_the_study_gives`; ARM e x86 deram arquivos idênticos no macOS |
 | Privacidade | Sem proprietário, sem cadastro, sem propriedade identificável | `test_the_public_clip_has_no_owner_or_property_fields` |
 | Isolamento | O pacote não usa rede; os testes recusam outros computadores | `test_the_suite_cannot_leave_this_computer` |
 
