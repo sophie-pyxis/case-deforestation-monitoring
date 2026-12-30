@@ -173,7 +173,7 @@ O código e seus comentários existem em inglês britânico. A página interativ
 |---|---|
 | [Arquitetura](docs/pt-BR/architecture.md) | Visões por leitor, atributos de qualidade e suas evidências |
 | [Decisões](docs/pt-BR/adr) | Contexto, decisão, opções recusadas e quando mudar |
-| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para sêniores, principal engineers e arquitetos |
+| [Guia de mentoria](docs/pt-BR/mentoring.md) | Perguntas para sêniores, principal engineers e arquitetos, e as mesmas ideias em outros repositórios |
 | [Fontes](docs/pt-BR/references.md) | Artigos, uma tese, padrões e documentação oficial |
 
 <!-- portfolio:bottom -->

@@ -39,3 +39,19 @@ Read the README first. Use the [simulator](https://sophie-pyxis.github.io/case-d
 1. In the simulator, find a choice with a total less than 1% away from the truth.
 2. Write one sentence that a newspaper would print about this total.
 3. Now read missed and false hectares. Write the sentence again.
+
+## The same idea in other repositories
+
+Read the two decisions side by side. The idea is the same, and the reasons are not.
+
+| Idea | Here | There |
+|---|---|---|
+| Refuse what cannot be understood | [0003](adr/0003-refuse-unknown-crs.md) | [GRARED: refuse the impossible, warn about the unlikely](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/blob/main/docs/adr/0004-refuse-or-warn.md) |
+| Report the conflict in place of hiding it | [0006](adr/0006-report-shared-ground.md) | [Beverage lakehouse: keep returns and unknown channels](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/adr/0002-keep-returns-and-unknowns.md) |
+| Count one thing once | [0005](adr/0005-first-month-wins.md) | [Credit score: a retry returns the first score](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/adr/0003-idempotent-writes.md) |
+
+**Compare.** The first month wins here, and the first answer wins in the credit score. When would the last one be the right choice?
+
+Which level would each decision have in your company, and who would approve it? The [decision guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/decision-guide.md) of ADR Hub helps you to answer.
+
+The free course [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/#casos) lists the lessons that use this repository.

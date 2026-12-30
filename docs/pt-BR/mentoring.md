@@ -39,3 +39,19 @@ Leia primeiro o README. Use o [simulador](https://sophie-pyxis.github.io/case-de
 1. No simulador, encontre uma escolha com total a menos de 1% da verdade.
 2. Escreva a frase que um jornal publicaria sobre esse total.
 3. Agora leia os hectares que faltam e os que nunca foram desmatados. Escreva a frase de novo.
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| Recusar o que não dá para entender | [0003](adr/0003-refuse-unknown-crs.md) | [GRARED: recusar o impossível, avisar sobre o improvável](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2/blob/main/docs/pt-BR/adr/0004-refuse-or-warn.md) |
+| Informar o conflito em vez de esconder | [0006](adr/0006-report-shared-ground.md) | [Lakehouse de bebidas: manter devoluções e canais desconhecidos](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse/blob/main/docs/pt-BR/adr/0002-keep-returns-and-unknowns.md) |
+| Contar uma coisa uma vez | [0005](adr/0005-first-month-wins.md) | [Escore de crédito: a repetição devolve o primeiro escore](https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/docs/pt-BR/adr/0003-idempotent-writes.md) |
+
+**Compare.** Aqui vence o primeiro mês, e no escore de crédito vence a primeira resposta. Quando a última seria a escolha certa?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.

@@ -171,7 +171,7 @@ Version 1 promised to fail if area was lost. A second reading found that it did 
 |---|---|
 | [Architecture](docs/architecture.md) | Views by reader, quality attributes and their evidence |
 | [Decisions](docs/adr) | Context, decision, refused options, and when to change |
-| [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects |
+| [Mentoring guide](docs/mentoring.md) | Questions for seniors, principal engineers and architects, and the same ideas in other repositories |
 | [Sources](docs/references.md) | Papers, a thesis, standards and official documentation |
 
 <!-- portfolio:bottom -->
