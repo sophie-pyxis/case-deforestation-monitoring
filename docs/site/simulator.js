@@ -186,11 +186,11 @@ if (typeof document !== "undefined") {
       // One line for each bar.
       bars.forEach(([name, hectares, colour], index) => {
         // Name on the left.
-        draw("text", find("bars"), { x: 0, y: 24 + index * 36, fill: "#b9c3ca", "font-size": 14 }).textContent = name;
+        draw("text", find("bars"), { x: 0, y: 24 + index * 36, fill: "#d3c8bf", "font-size": 14 }).textContent = name;
         // Length by hectares.
         draw("rect", find("bars"), { x: 105, y: 10 + index * 36, width: Math.max(2, (150 * hectares) / longest), height: 20, rx: 4, fill: colour });
         // The number at the end of the bar.
-        draw("text", find("bars"), { x: 112 + Math.max(2, (150 * hectares) / longest), y: 25 + index * 36, fill: "#f2f4f3", "font-size": 14 }).textContent = number(hectares);
+        draw("text", find("bars"), { x: 112 + Math.max(2, (150 * hectares) / longest), y: 25 + index * 36, fill: "#faf6f1", "font-size": 14 }).textContent = number(hectares);
       });
       // Every alert gets its colour or is hidden.
       for (const alert of alerts) {

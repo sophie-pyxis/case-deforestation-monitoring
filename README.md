@@ -7,10 +7,12 @@
 Measuring deforested area without counting a hectare twice, and knowing the size of each mistake.
 
 <!-- portfolio:top -->
-[![Interactive page](https://img.shields.io/badge/Interactive%20page-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/case-deforestation-monitoring/)
-[![Em português](https://img.shields.io/badge/Em%20portugu%C3%AAs-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/case-deforestation-monitoring/pt/)
-[![Tests](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-deforestation-monitoring/ci.yml?branch=main&style=for-the-badge&label=tests&labelColor=14181b)](https://github.com/sophie-pyxis/case-deforestation-monitoring/actions/workflows/ci.yml)
-[![MIT licence](https://img.shields.io/badge/MIT%20licence-14181b?style=for-the-badge)](LICENSE)
+[![Interactive page](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/interactive-page.svg)](https://sophie-pyxis.github.io/case-deforestation-monitoring/)
+[![Em português](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/em-portugues.svg)](https://sophie-pyxis.github.io/case-deforestation-monitoring/pt/)
+[![Tests](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-deforestation-monitoring/ci.yml?branch=main&style=for-the-badge&label=tests&labelColor=0b0a09)](https://github.com/sophie-pyxis/case-deforestation-monitoring/actions/workflows/ci.yml)
+[![MIT licence](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/mit-licence.svg)](LICENSE)
+
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 <!-- /portfolio:top -->
 
 > **Mentoring case study.** Inspired by hiring challenges I have taken and by processes I have run, in the geospatial technology sector. Rewritten from scratch with synthetic data and not affiliated with any company. I have 12+ years in data, including research, and have led and hired data teams.
@@ -175,6 +177,8 @@ Version 1 promised to fail if area was lost. A second reading found that it did 
 | [Sources](docs/references.md) | Papers, a thesis, standards and official documentation |
 
 <!-- portfolio:bottom -->
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
+
 ## More from this portfolio
 
 <table><tr>

@@ -7,10 +7,12 @@
 Medir a área desmatada sem contar um hectare duas vezes, e saber o tamanho de cada erro.
 
 <!-- portfolio:top -->
-[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/case-deforestation-monitoring/pt/)
-[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/case-deforestation-monitoring/)
-[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-deforestation-monitoring/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/case-deforestation-monitoring/actions/workflows/ci.yml)
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+[![Página interativa](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/pagina-interativa.svg)](https://sophie-pyxis.github.io/case-deforestation-monitoring/pt/)
+[![In English](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/in-english.svg)](https://sophie-pyxis.github.io/case-deforestation-monitoring/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-deforestation-monitoring/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=0b0a09)](https://github.com/sophie-pyxis/case-deforestation-monitoring/actions/workflows/ci.yml)
+[![Licença MIT](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/licenca-mit.svg)](LICENSE)
+
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 <!-- /portfolio:top -->
 
 > **Estudo de caso para mentoria.** Inspirado em desafios de contratação que fiz e em processos que conduzi, no setor de tecnologia geoespacial. Reescrito do zero com dados sintéticos e sem vínculo com nenhuma empresa. Tenho mais de 12 anos em dados, incluindo pesquisa, e já liderei e contratei times de dados.
@@ -177,6 +179,8 @@ O código e seus comentários existem em inglês britânico. A página interativ
 | [Fontes](docs/pt-BR/references.md) | Artigos, uma tese, padrões e documentação oficial |
 
 <!-- portfolio:bottom -->
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
+
 ## Mais deste portfólio
 
 <table><tr>
